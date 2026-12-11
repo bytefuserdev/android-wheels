@@ -10,7 +10,7 @@ The recipe’s `build_dependencies` are installed before this command, so pip ca
 
 | Backend/family | Registry status | Current execution behavior |
 | --- | --- | --- |
-| setuptools | Explicit adapter | Generic pip wheel command; legacy `setup.py` inspection maps to setuptools. |
+| setuptools | Explicit adapter | Generic pip wheel command; legacy `setup.py` inspection maps to setuptools. PyYAML’s `_pyyaml_pep517` wrapper is classified in this family because it bridges to `setuptools.build_meta`. |
 | Maturin | Explicit adapter | Generic pip wheel command. No Cargo target is set by this adapter. The build exports the detected `ANDROID_API_LEVEL`. |
 | meson-python | Explicit adapter | Generic pip wheel command; no Termux Meson cross file is created. |
 | scikit-build-core | Explicit adapter | Generic pip wheel command; no custom CMake toolchain is passed. |

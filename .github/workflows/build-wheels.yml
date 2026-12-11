@@ -2,7 +2,7 @@ name: Build Termux wheels
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - "build-requests/**"
       - "recipes/**"

@@ -40,7 +40,7 @@ Source URL and source SHA-256 are recorded from PyPI release metadata and build 
 
 All four recipes currently use empty version constraints, empty environment maps, and no patches. They are marked `reviewed` so discovery can create requests; they are not verified build results.
 
-For example, the pydantic-core recipe declares a Maturin backend, Rust, the `maturin` Python build dependency, and Termux `rust`/`clang` packages. The generic pip invocation may call Maturin through PEP 517, but the adapter does not add a custom Cargo target or cross-compilation configuration.
+For example, the pydantic-core recipe declares a Maturin backend, Rust, the `maturin` Python build dependency, and Termux `rust`/`clang` packages. The generic pip invocation may call Maturin through PEP 517, but the adapter does not add a custom Cargo target or cross-compilation configuration. PyYAML declares `_pyyaml_pep517`, a thin wrapper around `setuptools.build_meta`; the adapter classifies that known wrapper as setuptools. Its Cython build requirement is included explicitly because this builder disables pip build isolation.
 
 These abbreviated excerpts are copied from the checked-in recipes:
 
@@ -54,7 +54,7 @@ build:
   backend: setuptools
   adapter: tpip
   native_languages: [C, Cython]
-  build_dependencies: ["setuptools>=68", "wheel"]
+  build_dependencies: ["setuptools>=68", "wheel", "Cython>=3.0"]
   system_dependencies: [clang, libyaml]
   validation_system_dependencies: [libyaml]
 ```

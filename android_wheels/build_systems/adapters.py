@@ -32,7 +32,7 @@ class BuildAdapter:
 
 
 class SetuptoolsAdapter(BuildAdapter):
-    backend_names = ("setuptools", "setuptools.build_meta", "setuptools.build_meta:__legacy__")
+    backend_names = ("setuptools", "setuptools.build_meta", "setuptools.build_meta:__legacy__", "_pyyaml_pep517")
 
 
 class MaturinAdapter(BuildAdapter):

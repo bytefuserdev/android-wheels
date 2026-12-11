@@ -14,7 +14,7 @@ The build still has network access for Termux packages and pip requirements. Bui
 
 ## Validation and publishing
 
-Build output is not trusted as validated. The validator parses wheel metadata and ELF data, checks tags and architecture, then installs/imports inside Termux Docker. The publisher only receives a successful validation workflow artifact from the same repository’s `main` branch and rechecks the wheel checksum before archiving.
+Build output is not trusted as validated. The validator parses wheel metadata and ELF data, checks tags and architecture, then installs/imports inside Termux Docker. The publisher only receives a successful validation workflow artifact from the same repository’s `master` branch and rechecks the wheel checksum before archiving.
 
 The Git archive uses exclusive creation and rejects path escapes and conflicting artifacts. These controls do not prevent a maintainer or a separately privileged process from editing the Git repository manually; use protected branches and review.
 

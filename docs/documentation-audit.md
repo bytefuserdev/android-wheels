@@ -37,6 +37,7 @@ Audit date: 2026-12-11. This report describes the current checkout and the check
 - `README.md`: landing page, actual checkout status, audience navigation, configured targets, and development commands.
 - `CONTRIBUTING.md`: environment, package contribution checklist, review and patch limitations.
 - `SECURITY.md`: actual trust boundaries and token requirements.
+- Workflow investigation follow-up: corrected backend detection, sdist manifest selection, Android API detection, branch filters, and the relevant troubleshooting/build documentation.
 
 ## Features documented from implementation
 
@@ -45,7 +46,7 @@ PyPI source selection and SHA-256 verification; non-executing sdist inspection; 
 ## Missing or unverified features called out
 
 - No archived wheel, detected Python version, or deployed simple index is present.
-- Docker is unavailable in the workspace; real build, repair, installation, and import behavior are unverified.
+- Docker is unavailable in the local workspace. GitHub Actions run [48763010234](https://github.com/bytefuserdev/android-wheels/actions/runs/48763010234) did execute the Termux Docker jobs, but every package build failed before producing a wheel; successful repair, installation, and import behavior remain unverified.
 - Recipe patch application is not implemented; non-empty patch lists fail.
 - Build backend classes use one generic pip wheel command and have no specialized target/cross-file logic.
 - Dependency ordering is not connected to matrix job execution, and dependency compatibility handoff/caching is absent.
@@ -57,10 +58,10 @@ PyPI source selection and SHA-256 verification; non-executing sdist inspection; 
 
 ## Uncertainties and environment limits
 
-- No real GitHub Actions run was available from this workspace, so artifact handoffs, permissions, QEMU, and pushes have not been exercised end to end.
+- A real GitHub Actions run is now available, but it failed in all four build jobs. Validator and publisher handoffs, archive commits, and successful wheel validation have not been exercised end to end.
 - The workflow files were parsed as YAML; GitHub expression/action-schema validation depends on an Actions run or `actionlint` and is not claimed here.
 - The checked-in Python support metadata is empty. The detector was not run against live Termux repositories, so this audit confirms no live Python version.
-- The workspace has no `.git` directory, so a Git diff/status or commit could not be produced.
+- The repository is a Git checkout. The workflow-fix changes are uncommitted and have not been pushed.
 
 ## Verification performed for this documentation update
 
@@ -70,6 +71,13 @@ PyPI source selection and SHA-256 verification; non-executing sdist inspection; 
 - Ran `python -m compileall -q android_wheels scripts tests`: completed successfully.
 - Ran `python -m android_wheels.cli check-config`: loaded four recipes and printed the order `numpy`, `pydantic-core`, `pyyaml`, `scipy`.
 - Ran `--help` successfully for all nine documented `android_wheels.cli` subcommands.
-- Confirmed Docker and `actionlint` are unavailable in this workspace. No end-to-end container or GitHub Actions run was possible.
+- Confirmed Docker and `actionlint` are unavailable in this workspace during the initial documentation audit. The later workflow investigation is recorded below.
+
+## Follow-up checks for the reported workflow run
+
+- Confirmed the repository default branch is `master` and the linked run used `master` at `334420ae02d35be67ff14033628908a63d9dcc58`.
+- Inspected the four failed job reports: PyYAML’s PEP 517 wrapper was misclassified, NumPy’s nested vendored `pyproject.toml` overrode its root manifest in inspection, and SciPy plus pydantic-core stopped because Termux Clang exposed the Android API macro as an alias.
+- Updated those code paths and aligned the build and publishing branch filters with `master`.
+- Confirmed the local Clang API-detection command returns API 24 for target `aarch64-unknown-linux-android24`; `git diff --check` passed. The test suite and a new GitHub build run have not been run for these follow-up changes.
 
 See [compatibility](compatibility.md) for current availability and [testing](testing.md) for test scope.

@@ -56,7 +56,7 @@ Replace `MAJOR.MINOR` with the explicit CPython major.minor value you are testin
 python -m android_wheels.cli discover
 ```
 
-This contacts PyPI for each reviewed recipe, records newly found release metadata, downloads and inspects new sdists, and creates missing `build-requests/<package>/<version>.json` request files with status `awaiting_review`. The workflow opens a pull request for review. Merging the request to `main` triggers the build workflow.
+This contacts PyPI for each reviewed recipe, records newly found release metadata, downloads and inspects new sdists, and creates missing `build-requests/<package>/<version>.json` request files with status `awaiting_review`. The workflow opens a pull request for review. Merging the request to `master` triggers the build workflow.
 
 ## Try a real build
 

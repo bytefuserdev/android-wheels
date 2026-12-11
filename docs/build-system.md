@@ -8,7 +8,7 @@
 
 ## Request and matrix
 
-Discovery processes only root-level recipes with `review_status: reviewed`. A new release is recorded in `metadata/releases.json` and a missing request is created under `build-requests/`. The request is reviewed through the pull request before its merge to `main` triggers builds.
+Discovery processes only root-level recipes with `review_status: reviewed`. A new release is recorded in `metadata/releases.json` and a missing request is created under `build-requests/`. The request is reviewed through the pull request before its merge to `master` triggers builds.
 
 The matrix combines pending requests, `metadata/python-versions.json`, `config/architectures.yaml`, recipe restrictions, and archived successful attempts. Unsupported combinations have a skip reason in `metadata/last-build-matrix.json`; they are not successes. An empty Python support file yields no scheduled combinations.
 

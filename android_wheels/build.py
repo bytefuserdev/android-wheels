@@ -83,9 +83,14 @@ def build_in_termux_docker(release: SourceRelease, recipe: PackageRecipe, archit
         if key == "ANDROID_API_LEVEL":
             raise BuildError("ANDROID_API_LEVEL is derived from the Termux clang target and cannot be overridden by a recipe")
     build_environment = " ".join(f"{key}={shlex.quote(str(value))}" for key, value in recipe.env.items())
+    api_awk = '$2 == "__ANDROID_API__" {api=$3} $2 == "__ANDROID_MIN_SDK_VERSION__" {min=$3} END {if (api ~ /^[0-9]+$/) print api; else if (api == "__ANDROID_MIN_SDK_VERSION__" && min ~ /^[0-9]+$/) print min}'
+    api_detection = (
+        "android_api=$(clang -dM -E -x c /dev/null | awk " + shlex.quote(api_awk) + "); "
+        + "if ! [[ \"$android_api\" =~ ^[0-9]+$ ]]; then target=$(clang -dumpmachine); android_api=$(printf '%s' \"$target\" | sed -nE 's/.*-android([0-9]+)$/\\1/p'); fi; "
+    )
     check_and_build = (
         "set -e; "
-        + "android_api=$(clang -dM -E -x c /dev/null | awk '/^#define __ANDROID_API__ / {print $3; exit}'); "
+        + api_detection
         + "case \"$android_api\" in ''|*[!0-9]*) echo 'could not determine Android API from Termux clang target' >&2; exit 23;; esac; "
         + "export ANDROID_API_LEVEL=\"$android_api\"; "
         + "actual=$(python -c 'import sys; print(f\"{sys.version_info.major}.{sys.version_info.minor}\")'); "
@@ -105,7 +110,6 @@ def build_in_termux_docker(release: SourceRelease, recipe: PackageRecipe, archit
             " ".join(shlex.quote(arg) for arg in install_tpip),
             " ".join(shlex.quote(arg) for arg in setup_tpip),
             " ".join(shlex.quote(arg) for arg in setup_python),
-            "chmod 777 /work/out",
             check_and_build,
         ]),
     ]

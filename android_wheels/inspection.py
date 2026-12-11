@@ -17,6 +17,7 @@ def _safe_path(name: str) -> bool:
 def inspect_sdist(path: str) -> dict:
     """Read build metadata and file names without importing or executing package code."""
     files: dict[str, bytes] = {}
+    file_depths: dict[str, int] = {}
     languages: set[str] = set()
     try:
         if tarfile.is_tarfile(path):
@@ -30,10 +31,13 @@ def inspect_sdist(path: str) -> dict:
                     suffix = PurePosixPath(basename).suffix.lower()
                     if suffix in {".c", ".cc", ".cpp", ".cxx", ".rs", ".f", ".f90", ".f95", ".pyx", ".pxd"}:
                         languages.add({".c": "C", ".cc": "C++", ".cpp": "C++", ".cxx": "C++", ".rs": "Rust", ".f": "Fortran", ".f90": "Fortran", ".f95": "Fortran", ".pyx": "Cython", ".pxd": "Cython"}[suffix])
-                    if basename in {"pyproject.toml", "setup.py", "setup.cfg", "Cargo.toml", "CMakeLists.txt", "meson.build"} and member.size < 2_000_000:
+                    depth = len(PurePosixPath(member.name).parts)
+                    if (basename in {"pyproject.toml", "setup.py", "setup.cfg", "Cargo.toml", "CMakeLists.txt", "meson.build"}
+                            and member.size < 2_000_000 and depth < file_depths.get(basename, 1_000_000)):
                         stream = archive.extractfile(member)
                         if stream:
                             files[basename] = stream.read()
+                            file_depths[basename] = depth
         elif zipfile.is_zipfile(path):
             with zipfile.ZipFile(path) as archive:
                 for member in archive.infolist():
@@ -43,8 +47,11 @@ def inspect_sdist(path: str) -> dict:
                     suffix = PurePosixPath(basename).suffix.lower()
                     if suffix in {".c", ".cc", ".cpp", ".cxx", ".rs", ".f", ".f90", ".f95", ".pyx", ".pxd"}:
                         languages.add({".c": "C", ".cc": "C++", ".cpp": "C++", ".cxx": "C++", ".rs": "Rust", ".f": "Fortran", ".f90": "Fortran", ".f95": "Fortran", ".pyx": "Cython", ".pxd": "Cython"}[suffix])
-                    if basename in {"pyproject.toml", "setup.py", "setup.cfg", "Cargo.toml", "CMakeLists.txt", "meson.build"} and member.file_size < 2_000_000:
+                    depth = len(PurePosixPath(member.filename).parts)
+                    if (basename in {"pyproject.toml", "setup.py", "setup.cfg", "Cargo.toml", "CMakeLists.txt", "meson.build"}
+                            and member.file_size < 2_000_000 and depth < file_depths.get(basename, 1_000_000)):
                         files[basename] = archive.read(member)
+                        file_depths[basename] = depth
         else:
             raise InspectionError("unrecognized source archive format")
     except (tarfile.TarError, zipfile.BadZipFile, OSError) as exc:

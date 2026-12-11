@@ -1,6 +1,6 @@
 # GitHub Actions
 
-The checked-in workflows use `main` as the automation and publishing branch. The workflow files are not currently backed by a verified run from this workspace.
+The checked-in workflows use `master` as the automation and publishing branch. [Run 48763010234](https://github.com/bytefuserdev/android-wheels/actions/runs/48763010234) completed its matrix preparation but all four package build jobs failed; it did not verify any wheel or publishing handoff.
 
 ## Workflow summary
 
@@ -8,9 +8,9 @@ The checked-in workflows use `main` as the automation and publishing branch. The
 | --- | --- | --- | --- |
 | [`discover-releases.yml`](../.github/workflows/discover-releases.yml), “Discover Python releases” | Daily at `04:23 UTC`; manual dispatch, no inputs | `contents: write`, `pull-requests: write` | Runs discovery and opens/updates branch `bot/discovered-releases` with build requests. |
 | [`detect-termux-python.yml`](../.github/workflows/detect-termux-python.yml), “Detect Termux Python support” | Daily at `04:41 UTC`; manual inputs `manual_override`, `override_architectures` | `contents: write` | Updates `metadata/python-versions.json` and pushes a commit if changed. |
-| [`build-wheels.yml`](../.github/workflows/build-wheels.yml), “Build Termux wheels” | Push to `main` touching `build-requests/**` or `recipes/**`; manual package, version, architecture, Python version, revision inputs | `contents: read` | Prepares matrix, runs per-combination Docker builds, uploads matrix/build artifacts. |
+| [`build-wheels.yml`](../.github/workflows/build-wheels.yml), “Build Termux wheels” | Push to `master` touching `build-requests/**` or `recipes/**`; manual package, version, architecture, Python version, revision inputs | `contents: read` | Prepares matrix, runs per-combination Docker builds, uploads matrix/build artifacts. |
 | [`validate-wheels.yml`](../.github/workflows/validate-wheels.yml), “Validate built wheels” | Completion of build workflow for success/failure; manual `run_id` | `actions: read`, `contents: read` | Downloads build artifacts, configures QEMU, validates and tests wheels, uploads validated wheel/failure records. |
-| [`publish-wheels.yml`](../.github/workflows/publish-wheels.yml), “Publish validated wheel archive” | Completion of validation workflow | `actions: read`, `contents: write` | Publishes only after successful validator run, same repository, `main` branch, and a validator run initiated by `workflow_run`. |
+| [`publish-wheels.yml`](../.github/workflows/publish-wheels.yml), “Publish validated wheel archive” | Completion of validation workflow | `actions: read`, `contents: write` | Publishes only after successful validator run, same repository, `master` branch, and a validator run initiated by `workflow_run`. |
 
 The Python detection workflow does not subscribe to upstream Termux GitHub changes. The schedule and manual dispatch are its update mechanisms.
 
@@ -48,17 +48,17 @@ Build inputs are:
 - `python_version`: must be in current detected metadata.
 - `build_revision`: positive integer, default `1`.
 
-The workflow selects only versions recorded in Python detection metadata. A build manually dispatched from `main` is still followed by the normal validation workflow and can publish if all publisher conditions hold. Manually dispatching the validator directly is for validation only; the publisher rejects a validation run whose event was not `workflow_run`.
+The workflow selects only versions recorded in Python detection metadata. A build manually dispatched from `master` is still followed by the normal validation workflow and can publish if all publisher conditions hold. Manually dispatching the validator directly is for validation only; the publisher rejects a validation run whose event was not `workflow_run`.
 
 ## Repository settings and secrets
 
 - Allow GitHub Actions to write contents and create pull requests in repository Actions settings.
-- Protect `main` and require review for recipes, workflows, and storage/publishing changes.
+- Protect `master` and require review for recipes, workflows, and storage/publishing changes.
 - The default Git backend needs no custom secret; the workflows use the built-in `GITHUB_TOKEN` with declared permissions.
 - The optional GitHub Releases backend uses `GH_TOKEN`/`GITHUB_TOKEN` through `gh` and needs release write access.
 - Do not expose publishing tokens to pull-request build code. Build and validation workflows declare read-only contents access.
 
-The publisher’s branch filter is literally `main`; a repository using another default branch must update the workflow before expecting archive commits.
+The publisher’s branch filter is literally `master`; a repository using another default branch must update the workflow before expecting archive commits.
 
 The release-discovery workflow can be run manually without inputs. The Python-detection workflow accepts `manual_override` and the comma-separated `override_architectures`; use those only for recovery/testing as described in [Python version discovery](python-versions.md). The validator can be manually run with the required build `run_id`, but its publisher handoff intentionally accepts only validator runs triggered by `workflow_run`.
 

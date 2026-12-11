@@ -24,9 +24,9 @@ The current workspace used for development has no Docker executable; actual imag
 
 ## Android API level cannot be determined
 
-The build asks Termux Clang to preprocess an empty C input and reads the `__ANDROID_API__` macro. If it is absent or nonnumeric, the build fails before pip builds the sdist. The builder exports the detected value as `ANDROID_API_LEVEL`; recipes may not override it.
+The build asks Termux Clang to preprocess an empty C input, resolves `__ANDROID_API__` when it aliases `__ANDROID_MIN_SDK_VERSION__`, and falls back to the API suffix in `clang -dumpmachine`. If none yields a numeric value, the build fails before pip builds the sdist. The builder exports the detected value as `ANDROID_API_LEVEL`; recipes may not override it.
 
-**General diagnostic:** inspect `clang -dM -E -x c /dev/null` inside the same Termux Docker image. Do not substitute a guessed API level.
+**General diagnostic:** inspect both `clang -dM -E -x c /dev/null` and `clang -dumpmachine` inside the same Termux Docker image. Do not substitute a guessed API level.
 
 ## Python version mismatch inside Docker
 
@@ -40,7 +40,7 @@ The source inspector does not discover every native library or compiler requirem
 
 ## Recipe mismatch or patch failure
 
-The build rejects a detected backend family that differs from the reviewed recipe and rejects native language extensions missing from `native_languages`. Any non-empty `patches` field fails explicitly: patch application is not implemented. See [patch management](package-patching.md).
+The build rejects a detected backend family that differs from the reviewed recipe and rejects native language extensions missing from `native_languages`. PyYAML’s `_pyyaml_pep517` wrapper is recognized as setuptools. The inspector prefers the shallowest matching manifest in the source archive so nested vendored projects do not normally replace the package-root manifest. For another mismatch, inspect the root `pyproject.toml` and confirm the recipe backend family. Any non-empty `patches` field fails explicitly: patch application is not implemented. See [patch management](package-patching.md).
 
 ## Wheel validation errors
 

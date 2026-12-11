@@ -9,7 +9,7 @@ build:
   adapter: tpip
   native_languages: [C, Cython]
   compilers: [clang]
-  build_dependencies: ["setuptools>=68", "wheel"]
+  build_dependencies: ["setuptools>=68", "wheel", "Cython>=3.0"]
   system_dependencies: [clang, libyaml]
   runtime_dependencies: []
   validation_system_dependencies: [libyaml]
