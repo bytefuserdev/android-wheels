@@ -4,7 +4,7 @@
 
 `android_wheels.pypi` selects the highest stable PEP 440 version that has a non-yanked sdist and a 64-digit SHA-256 in PyPI JSON. It ignores prereleases and development releases. `download_verified` checks HTTPS, rejects unsafe filenames, downloads to a temporary file, and verifies the advertised digest.
 
-`android_wheels.inspection.inspect_sdist` accepts tar or zip archives, rejects absolute and `..` member paths, notes selected manifest files, and detects C, C++, Rust, Fortran, and Cython files by suffix. It does not import `setup.py` or run the backend. Its backend parser reads the first simple `build-backend` line in `pyproject.toml`, or labels a source containing `setup.py` as legacy setuptools. It does not parse all dependencies, native library declarations, optional features, or build scripts.
+`android_wheels.inspection.inspect_sdist` accepts tar or zip archives, rejects absolute and `..` member paths, notes selected manifest files, and detects C, C++, Rust, Fortran, and Cython files by suffix in build-source paths. Files under documentation, example, and test directories are reported separately as auxiliary native languages and do not block a build. It does not import `setup.py` or run the backend. Its backend parser reads the first simple `build-backend` line in `pyproject.toml`, or labels a source containing `setup.py` as legacy setuptools. It does not parse all dependencies, native library declarations, optional features, or build scripts.
 
 ## Request and matrix
 

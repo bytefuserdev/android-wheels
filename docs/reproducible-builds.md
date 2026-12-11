@@ -6,7 +6,7 @@ Android Wheels records useful provenance, but the current implementation does no
 
 - Source archive filename, URL, and SHA-256 from PyPI.
 - Architecture-specific Termux Docker tag, resolved registry digest, and Docker platform.
-- Termux package listing, Python version, machine/system strings, Clang version line, Cargo version output, and derived Android API level when the build reaches environment capture.
+- Termux package listing, Python version, machine/system strings, Clang version line, Cargo version output when Cargo is installed (otherwise null), and derived Android API level when the build reaches environment capture.
 - Build timestamp, revision, run IDs, Python ABI, architecture, logs reference, wheel filename, checksum, and validation results.
 
 The source archive is mounted read-only during the build and its SHA-256 is checked again after the Docker process completes.

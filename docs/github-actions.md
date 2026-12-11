@@ -1,6 +1,6 @@
 # GitHub Actions
 
-The checked-in workflows use `master` as the automation and publishing branch. [Run 48763010234](https://github.com/bytefuserdev/android-wheels/actions/runs/48763010234) completed its matrix preparation but all four package build jobs failed; it did not verify any wheel or publishing handoff.
+The checked-in workflows use `master` as the automation and publishing branch. [Run 48763010234](https://github.com/bytefuserdev/android-wheels/actions/runs/48763010234) completed matrix preparation but all four package builds failed. The later push-triggered [run 48768591130](https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130) also prepared its matrix and exposed additional build-report/source-inspection issues. Neither run verified a wheel or publishing handoff.
 
 ## Workflow summary
 

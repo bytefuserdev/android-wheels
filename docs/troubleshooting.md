@@ -40,7 +40,7 @@ The source inspector does not discover every native library or compiler requirem
 
 ## Recipe mismatch or patch failure
 
-The build rejects a detected backend family that differs from the reviewed recipe and rejects native language extensions missing from `native_languages`. PyYAML’s `_pyyaml_pep517` wrapper is recognized as setuptools. The inspector prefers the shallowest matching manifest in the source archive so nested vendored projects do not normally replace the package-root manifest. For another mismatch, inspect the root `pyproject.toml` and confirm the recipe backend family. Any non-empty `patches` field fails explicitly: patch application is not implemented. See [patch management](package-patching.md).
+The build rejects a detected backend family that differs from the reviewed recipe and rejects native language extensions missing from `native_languages`. PyYAML’s `_pyyaml_pep517` wrapper is recognized as setuptools. The inspector prefers the shallowest matching manifest in the source archive so nested vendored projects do not normally replace the package-root manifest. Its build-language gate ignores documentation, example, and test directories and reports those languages separately. For another mismatch, inspect the root `pyproject.toml` and confirm the recipe backend family. Any non-empty `patches` field fails explicitly: patch application is not implemented. See [patch management](package-patching.md).
 
 ## Wheel validation errors
 

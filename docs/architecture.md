@@ -31,7 +31,7 @@ The checked-in metadata starts empty for Python support, releases, builds, and a
 | --- | --- | --- |
 | `android_wheels/cli.py` | CLI commands and workflow entry points | Commands require repository-relative config and metadata. |
 | `pypi.py`, `releases.py` | Stable sdist selection, download checksum, discovery history | Only recipes in `recipes/` with `review_status: reviewed` are discovered. |
-| `inspection.py` | Safe member-path checks, simple backend/language detection | It does not execute source, but it does not infer all native libraries or compiler requirements. |
+| `inspection.py` | Safe member-path checks, root-manifest selection, and build-source language detection; test/docs/example languages are reported separately | It does not execute source, but it does not infer all native libraries or compiler requirements. |
 | `python_support.py` | Parse Termux Python source version and compare current package indexes | Currently recognizes one `python` package and derives CPython minor/ABI from its version string. |
 | `architectures.py`, `matrix.py` | Validate four targets and enumerate combinations/skips | Matrix data comes only from recorded Python support and pending requests. |
 | `dependencies.py` | Build a recipe dependency graph and topological order | The GitHub matrix does not consume that order or pass wheels between jobs. |
