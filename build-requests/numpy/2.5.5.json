@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-12-11T10:20:56+00:00",
+  "package": "numpy",
+  "recipe": "/home/runner/work/android-wheels/android-wheels/recipes/numpy.yaml",
+  "source_filename": "numpy-2.5.5.tar.gz",
+  "source_inspection": {
+    "build_backend": "setuptools.build_meta",
+    "cargo_manifest_present": true,
+    "cmake_present": true,
+    "files_inspected": [
+      "CMakeLists.txt",
+      "Cargo.toml",
+      "meson.build",
+      "pyproject.toml",
+      "setup.cfg",
+      "setup.py"
+    ],
+    "meson_present": true,
+    "native_code_detected": true,
+    "native_languages": [
+      "C",
+      "C++",
+      "Cython",
+      "Fortran",
+      "Rust"
+    ],
+    "source_files_executed": false
+  },
+  "source_sha256": "5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf",
+  "source_url": "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz",
+  "status": "awaiting_review",
+  "version": "2.5.5"
+}
