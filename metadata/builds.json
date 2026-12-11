@@ -1,3 +1,450 @@
 {
-  "builds": []
+  "builds": [
+    {
+      "android_abi": "arm64-v8a",
+      "architecture": "aarch64",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "meson-python",
+      "build_id": "numpy-2.5.5-cp314-aarch64-r1-run48768591130-try1",
+      "build_log": null,
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:58:58+00:00",
+      "failure_details": "sdist contains undeclared native languages requiring recipe review: ['Fortran', 'Rust']",
+      "import_names": [
+        "numpy"
+      ],
+      "native_dependencies": [
+        "clang",
+        "libopenblas",
+        "pkg-config"
+      ],
+      "native_languages": [
+        "C",
+        "C++",
+        "Cython"
+      ],
+      "package": "numpy",
+      "pypi_name": "numpy",
+      "pypi_url": "https://pypi.org/project/numpy/2.5.5/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf",
+      "source_url": "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [
+        "libopenblas"
+      ],
+      "version": "2.5.5"
+    },
+    {
+      "android_abi": "armeabi-v7a",
+      "architecture": "arm",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "meson-python",
+      "build_id": "numpy-2.5.5-cp314-arm-r1-run48768591130-try1",
+      "build_log": null,
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:58:56+00:00",
+      "failure_details": "sdist contains undeclared native languages requiring recipe review: ['Fortran', 'Rust']",
+      "import_names": [
+        "numpy"
+      ],
+      "native_dependencies": [
+        "clang",
+        "libopenblas",
+        "pkg-config"
+      ],
+      "native_languages": [
+        "C",
+        "C++",
+        "Cython"
+      ],
+      "package": "numpy",
+      "pypi_name": "numpy",
+      "pypi_url": "https://pypi.org/project/numpy/2.5.5/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf",
+      "source_url": "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [
+        "libopenblas"
+      ],
+      "version": "2.5.5"
+    },
+    {
+      "android_abi": "x86",
+      "architecture": "i686",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "meson-python",
+      "build_id": "numpy-2.5.5-cp314-i686-r1-run48768591130-try1",
+      "build_log": null,
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:58:40+00:00",
+      "failure_details": "sdist contains undeclared native languages requiring recipe review: ['Fortran', 'Rust']",
+      "import_names": [
+        "numpy"
+      ],
+      "native_dependencies": [
+        "clang",
+        "libopenblas",
+        "pkg-config"
+      ],
+      "native_languages": [
+        "C",
+        "C++",
+        "Cython"
+      ],
+      "package": "numpy",
+      "pypi_name": "numpy",
+      "pypi_url": "https://pypi.org/project/numpy/2.5.5/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf",
+      "source_url": "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [
+        "libopenblas"
+      ],
+      "version": "2.5.5"
+    },
+    {
+      "android_abi": "x86_64",
+      "architecture": "x86_64",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "meson-python",
+      "build_id": "numpy-2.5.5-cp314-x86_64-r1-run48768591130-try1",
+      "build_log": null,
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:58:40+00:00",
+      "failure_details": "sdist contains undeclared native languages requiring recipe review: ['Fortran', 'Rust']",
+      "import_names": [
+        "numpy"
+      ],
+      "native_dependencies": [
+        "clang",
+        "libopenblas",
+        "pkg-config"
+      ],
+      "native_languages": [
+        "C",
+        "C++",
+        "Cython"
+      ],
+      "package": "numpy",
+      "pypi_name": "numpy",
+      "pypi_url": "https://pypi.org/project/numpy/2.5.5/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf",
+      "source_url": "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [
+        "libopenblas"
+      ],
+      "version": "2.5.5"
+    },
+    {
+      "android_abi": "arm64-v8a",
+      "architecture": "aarch64",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "maturin",
+      "build_id": "pydantic-core-2.50.5-cp314-aarch64-r1-run48768591130-try1",
+      "build_log": "/home/runner/work/android-wheels/android-wheels/build-output/pydantic-core-2.50.5-3.14-aarch64/build.log",
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:58:57+00:00",
+      "failure_details": "Termux Docker build failed (exit 1); see /home/runner/work/android-wheels/android-wheels/build-output/pydantic-core-2.50.5-3.14-aarch64/build.log\nd-execinfo (0.1-3) ...\nSetting up libcrypt (0.2-6) ...\nSetting up ncurses-ui-libs (6.6.20260307+really6.5.20250830) ...\nSetting up xorg-util-macros (1.20.2) ...\nSetting up make (4.4.1-1) ...\nSetting up libxau (1.0.12-2) ...\nSetting up libcompiler-rt (21.1.8-3) ...\nSetting up tcl (9.1.0) ...\nSetting up xorgproto (2026.1) ...\nSetting up libxcb (1.17.0-1) ...\nSetting up liblzo (2.10-5) ...\nSetting up python (3.14.10-2) ...\nSetting up libxml2 (2.15.4-1) ...\nSetting up brotli (1.2.1) ...\nSetting up python-ensurepip-wheels (3.14.10-2) ...\nSetting up libx11 (1.8.14) ...\nSetting up freetype (2.15.0) ...\nSetting up python-pip (26.3-1) ...\npip setup...\nWriting to /data/data/com.termux/files/usr/etc/pip.conf\nSetting up libllvm (21.1.8-3) ...\nSetting up libxext (1.3.7) ...\nSetting up glib (2.90.2) ...\nNo schema files found: doing nothing.\nSetting up fontconfig (2.18.4) ...\nSetting up libxss (1.2.5) ...\nSetting up lld (21.1.8-3) ...\nSetting up libxrender (0.9.13) ...\nSetting up pkg-config (0.29.2-3) ...\nSetting up llvm (21.1.8-3) ...\nSetting up libxft (2.3.9-1) ...\nSetting up libcairo (1.18.6) ...\nSetting up harfbuzz (15.2.0) ...\nSetting up clang (21.1.8-3) ...\nSetting up tk (9.1.0-1) ...\nSetting up python-tkinter (9.1.0-1) ...\nSetting up rust (1.100.1) ...\nCollecting termux-pip\n  Downloading termux_pip-0.1b19-py3-none-any.whl.metadata (3.1 kB)\nDownloading termux_pip-0.1b19-py3-none-any.whl (13 kB)\nInstalling collected packages: termux-pip\nSuccessfully installed termux-pip-0.1b19\n\u001b[94m[INFO]\u001b[0m Checking existing pip configuration...\n\u001b[94m[INFO]\u001b[0m Adding https://tpypi.loamfy-tools.workers.dev to configuration...\n\u001b[94m[INFO]\u001b[0m New extra-index-url list: https://tpypi.loamfy-tools.workers.dev\n\u001b[92m[SUCCESS]\u001b[0m Successfully updated pip configuration.\nLooking in indexes: https://pypi.org/simple, https://tpypi.loamfy-tools.workers.dev\nCollecting maturin<2,>=1.8\n  Downloading maturin-1.16.0-cp314-cp314-android_24_arm64_v8a.whl (6.5 MB)\n     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.5/6.5 MB 9.9 MB/s  0:00:01\nRequirement already satisfied: termux-pip[build] in /data/data/com.termux/files/usr/lib/python3.14/site-packages (0.1b19)\nCollecting packaging (from termux-pip[build])\n  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)\nCollecting unearth (from termux-pip[build])\n  Downloading unearth-0.19.0-py3-none-any.whl.metadata (3.8 kB)\nCollecting pyyaml (from termux-pip[build])\n  Downloading pyyaml-6.0.4-cp314-cp314-android_24_arm64_v8a.whl (466 kB)\nCollecting wheel (from termux-pip[build])\n  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)\nCollecting tqdm (from termux-pip[build])\n  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)\nCollecting httpx2<3,>=2.0 (from unearth->termux-pip[build])\n  Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)\nCollecting anyio>=4.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)\nCollecting httpcore2==2.18.1 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)\nCollecting idna>=3.18 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)\nCollecting truststore>=0.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)\nCollecting h11>=0.16 (from httpcore2==2.18.1->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)\nCollecting typing_extensions>=4.16.0 (from anyio>=4.10->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)\nDownloading packaging-26.4-py3-none-any.whl (140 kB)\nDownloading tqdm-4.70.1-py3-none-any.whl (80 kB)\nDownloading unearth-0.19.0-py3-none-any.whl (49 kB)\nDownloading httpx2-2.18.1-py3-none-any.whl (99 kB)\nDownloading httpcore2-2.18.1-py3-none-any.whl (87 kB)\nDownloading anyio-4.16.0-py3-none-any.whl (134 kB)\nDownloading h11-0.16.0-py3-none-any.whl (37 kB)\nDownloading idna-3.22-py3-none-any.whl (70 kB)\nDownloading truststore-0.10.5-py3-none-any.whl (19 kB)\nDownloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)\nDownloading wheel-0.48.0-py3-none-any.whl (33 kB)\nInstalling collected packages: typing_extensions, truststore, tqdm, pyyaml, packaging, maturin, idna, h11, wheel, httpcore2, anyio, httpx2, unearth\n\nSuccessfully installed anyio-4.16.0 h11-0.16.0 httpcore2-2.18.1 httpx2-2.18.1 idna-3.22 maturin-1.16.0 packaging-26.4 pyyaml-6.0.4 tqdm-4.70.1 truststore-0.10.5 typing_extensions-4.16.0 unearth-0.19.0 wheel-0.48.0\nLooking in indexes: https://pypi.org/simple, https://tpypi.loamfy-tools.workers.dev\nProcessing ./source/pydantic_core-2.50.5.tar.gz\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: pydantic_core\n  Building wheel for pydantic_core (pyproject.toml): started\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): finished with status 'done'\n  Created wheel for pydantic_core: filename=pydantic_core-2.50.5-cp314-cp314-android_24_arm64_v8a.whl size=2118385 sha256=c6156b32683dd0236f34a8a7e839be8c2efe7ad0c844a8f6fe30f1facb3dd203\n  Stored in directory: /data/data/com.termux/files/home/.cache/pip/wheels/fd/2e/ef/9d66d0edeca7ad2d0cae632be25d5f1a093e27d3160c1ec74b\nSuccessfully built pydantic_core\n\u001b[94m[INFO]\u001b[0m Starting repair for: pydantic_core-2.50.5-cp314-cp314-android_24_arm64_v8a.whl\nUnpacking to: /data/data/com.termux/files/usr/tmp/tmplovs1ob6/pydantic_core-2.50.5...OK\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/bin/tpip\", line 6, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/tpip/cli.py\", line 40, in main\n    run_repair(args.wheel, args.wheel_dir)\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/tpip/commands/repair.py\", line 76, in run_repair\n    needed_libs = _patchelf(['--print-needed', str(current_so)]).split('\\n')\n                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/tpip/commands/repair.py\", line 38, in _patchelf\n    return subprocess.run(['patchelf', '--page-size', '16384', *args], capture_output=True, text=True, check=True).stdout.strip()\n           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 555, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1039, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        pass_fds, cwd, env,\n                        ^^^^^^^^^^^^^^^^^^^\n    ...<5 lines>...\n                        gid, gids, uid, umask,\n                        ^^^^^^^^^^^^^^^^^^^^^^\n                        start_new_session, process_group)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1988, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'patchelf'\n",
+      "import_names": [
+        "pydantic_core"
+      ],
+      "native_dependencies": [
+        "clang",
+        "rust"
+      ],
+      "native_languages": [
+        "Rust"
+      ],
+      "package": "pydantic-core",
+      "pypi_name": "pydantic-core",
+      "pypi_url": "https://pypi.org/project/pydantic-core/2.50.5/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d",
+      "source_url": "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [],
+      "version": "2.50.5"
+    },
+    {
+      "android_abi": "armeabi-v7a",
+      "architecture": "arm",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "maturin",
+      "build_id": "pydantic-core-2.50.5-cp314-arm-r1-run48768591130-try1",
+      "build_log": "/home/runner/work/android-wheels/android-wheels/build-output/pydantic-core-2.50.5-3.14-arm/build.log",
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:59:00+00:00",
+      "failure_details": "Termux Docker build failed (exit 1); see /home/runner/work/android-wheels/android-wheels/build-output/pydantic-core-2.50.5-3.14-arm/build.log\nutil-macros (1.20.2) ...\nSetting up make (4.4.1-1) ...\nSetting up libxau (1.0.12-2) ...\nSetting up libcompiler-rt (21.1.8-3) ...\nSetting up tcl (9.1.0) ...\nSetting up xorgproto (2026.1) ...\nSetting up libxcb (1.17.0-1) ...\nSetting up liblzo (2.10-5) ...\nSetting up python (3.14.10-2) ...\nSetting up libxml2 (2.15.4-1) ...\nSetting up rust-std-armv7-linux-androideabi (1.100.1) ...\nSetting up brotli (1.2.1) ...\nSetting up python-ensurepip-wheels (3.14.10-2) ...\nSetting up libx11 (1.8.14) ...\nSetting up freetype (2.15.0) ...\nSetting up python-pip (26.3.1) ...\npip setup...\nWriting to /data/data/com.termux/files/usr/etc/pip.conf\nSetting up libllvm (21.1.8-3) ...\nSetting up libxext (1.3.7) ...\nSetting up glib (2.90.2) ...\nNo schema files found: doing nothing.\nSetting up fontconfig (2.18.4) ...\nSetting up libxss (1.2.5) ...\nSetting up lld (21.1.8-3) ...\nSetting up libxrender (0.9.13) ...\nSetting up pkg-config (0.29.2-3) ...\nSetting up llvm (21.1.8-3) ...\nSetting up libxft (2.3.9-1) ...\nSetting up libcairo (1.18.6) ...\nSetting up harfbuzz (15.2.0) ...\nSetting up clang (21.1.8-3) ...\nSetting up tk (9.1.0-1) ...\nSetting up python-tkinter (9.1.0-1) ...\nSetting up rust (1.100.1) ...\nCollecting termux-pip\n  Downloading termux_pip-0.1b19-py3-none-any.whl.metadata (3.1 kB)\nDownloading termux_pip-0.1b19-py3-none-any.whl (13 kB)\nInstalling collected packages: termux-pip\nSuccessfully installed termux-pip-0.1b19\n\u001b[94m[INFO]\u001b[0m Checking existing pip configuration...\n\u001b[94m[INFO]\u001b[0m Adding https://tpypi.loamfy-tools.workers.dev to configuration...\n\u001b[94m[INFO]\u001b[0m New extra-index-url list: https://tpypi.loamfy-tools.workers.dev\n\u001b[92m[SUCCESS]\u001b[0m Successfully updated pip configuration.\nLooking in indexes: https://pypi.org/simple, https://tpypi.loamfy-tools.workers.dev\nCollecting maturin<2,>=1.8\n  Downloading maturin-1.16.0-cp314-cp314-android_24_armeabi_v7a.whl (5.8 MB)\n     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.8/5.8 MB 9.3 MB/s  0:00:00\nRequirement already satisfied: termux-pip[build] in /data/data/com.termux/files/usr/lib/python3.14/site-packages (0.1b19)\nCollecting packaging (from termux-pip[build])\n  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)\nCollecting unearth (from termux-pip[build])\n  Downloading unearth-0.19.0-py3-none-any.whl.metadata (3.8 kB)\nCollecting pyyaml (from termux-pip[build])\n  Downloading pyyaml-6.0.4-cp314-cp314-android_24_armeabi_v7a.whl (413 kB)\nCollecting wheel (from termux-pip[build])\n  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)\nCollecting tqdm (from termux-pip[build])\n  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)\nCollecting httpx2<3,>=2.0 (from unearth->termux-pip[build])\n  Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)\nCollecting anyio>=4.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)\nCollecting httpcore2==2.18.1 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)\nCollecting idna>=3.18 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)\nCollecting truststore>=0.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)\nCollecting h11>=0.16 (from httpcore2==2.18.1->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)\nCollecting typing_extensions>=4.16.0 (from anyio>=4.10->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)\nDownloading packaging-26.4-py3-none-any.whl (140 kB)\nDownloading tqdm-4.70.1-py3-none-any.whl (80 kB)\nDownloading unearth-0.19.0-py3-none-any.whl (49 kB)\nDownloading httpx2-2.18.1-py3-none-any.whl (99 kB)\nDownloading httpcore2-2.18.1-py3-none-any.whl (87 kB)\nDownloading anyio-4.16.0-py3-none-any.whl (134 kB)\nDownloading h11-0.16.0-py3-none-any.whl (37 kB)\nDownloading idna-3.22-py3-none-any.whl (70 kB)\nDownloading truststore-0.10.5-py3-none-any.whl (19 kB)\nDownloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)\nDownloading wheel-0.48.0-py3-none-any.whl (33 kB)\nInstalling collected packages: typing_extensions, truststore, tqdm, pyyaml, packaging, maturin, idna, h11, wheel, httpcore2, anyio, httpx2, unearth\n\nSuccessfully installed anyio-4.16.0 h11-0.16.0 httpcore2-2.18.1 httpx2-2.18.1 idna-3.22 maturin-1.16.0 packaging-26.4 pyyaml-6.0.4 tqdm-4.70.1 truststore-0.10.5 typing_extensions-4.16.0 unearth-0.19.0 wheel-0.48.0\nLooking in indexes: https://pypi.org/simple, https://tpypi.loamfy-tools.workers.dev\nProcessing ./source/pydantic_core-2.50.5.tar.gz\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: pydantic_core\n  Building wheel for pydantic_core (pyproject.toml): started\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): finished with status 'done'\n  Created wheel for pydantic_core: filename=pydantic_core-2.50.5-cp314-cp314-android_24_armeabi_v7a.whl size=1984594 sha256=3dbe90e8b9c6481c8733131cca0d29be75d427d32fa7ebb60f91504ffbdc4523\n  Stored in directory: /data/data/com.termux/files/home/.cache/pip/wheels/fd/2e/ef/9d66d0edeca7ad2d0cae632be25d5f1a093e27d3160c1ec74b\nSuccessfully built pydantic_core\n\u001b[94m[INFO]\u001b[0m Starting repair for: pydantic_core-2.50.5-cp314-cp314-android_24_armeabi_v7a.whl\nUnpacking to: /data/data/com.termux/files/usr/tmp/tmpdgqt7ryb/pydantic_core-2.50.5...OK\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/bin/tpip\", line 6, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/tpip/cli.py\", line 40, in main\n    run_repair(args.wheel, args.wheel_dir)\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/tpip/commands/repair.py\", line 76, in run_repair\n    needed_libs = _patchelf(['--print-needed', str(current_so)]).split('\\n')\n                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/tpip/commands/repair.py\", line 38, in _patchelf\n    return subprocess.run(['patchelf', '--page-size', '16384', *args], capture_output=True, text=True, check=True).stdout.strip()\n           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 555, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1039, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        pass_fds, cwd, env,\n                        ^^^^^^^^^^^^^^^^^^^\n    ...<5 lines>...\n                        gid, gids, uid, umask,\n                        ^^^^^^^^^^^^^^^^^^^^^^\n                        start_new_session, process_group)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1988, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'patchelf'\n",
+      "import_names": [
+        "pydantic_core"
+      ],
+      "native_dependencies": [
+        "clang",
+        "rust"
+      ],
+      "native_languages": [
+        "Rust"
+      ],
+      "package": "pydantic-core",
+      "pypi_name": "pydantic-core",
+      "pypi_url": "https://pypi.org/project/pydantic-core/2.50.5/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d",
+      "source_url": "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [],
+      "version": "2.50.5"
+    },
+    {
+      "android_abi": "x86",
+      "architecture": "i686",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "maturin",
+      "build_id": "pydantic-core-2.50.5-cp314-i686-r1-run48768591130-try1",
+      "build_log": "/home/runner/work/android-wheels/android-wheels/build-output/pydantic-core-2.50.5-3.14-i686/build.log",
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:58:40+00:00",
+      "failure_details": "Termux Docker build failed (exit 23); see /home/runner/work/android-wheels/android-wheels/build-output/pydantic-core-2.50.5-3.14-i686/build.log\nStarting fallback run of termux bootstrap second stage\n[*] Running termux bootstrap second stage\n[*] Running postinst maintainer scripts\n[*] Running 'coreutils' package postinst\n[*] Running 'less' package postinst\n[*] Running 'nano' package postinst\n[*] Running 'termux-exec' package postinst\ntermux-exec.postinst: Start\ntermux-exec.postinst: Setting primary Termux '$LD_PRELOAD' library\n/data/data/com.termux/files/usr/bin/getprop: 3: exec: /system/bin/getprop: not found\ntermux-exec.postinst: Failed to get android_build_version_sdk value from 'getprop': ''\ntermux-exec.postinst: Skipping setting primary Termux '$LD_PRELOAD' library as android_build_version_sdk value is not available\ntermux-exec.postinst: End\n[*] Running 'util-linux' package postinst\n[*] The termux bootstrap second stage completed successfully\nNo mirror or mirror group selected. You might want to select one by running 'termux-change-repo'\nTesting the available mirrors:\n[*] (10) https://packages-cf.termux.dev/apt/termux-main: bad\n[*] (1) https://mirror.freedif.org/termux/termux-main: bad\n[*] (1) https://linux.domainesia.com/applications/termux/termux-main: bad\n[*] (1) https://mirrors.saswata.cc/termux/termux-main: bad\n[*] (1) https://mirror.rinarin.dev/termux/termux-main: bad\n[*] (1) https://mirrors.krnk.org/apt/termux/termux-main: bad\n[*] (1) https://mirror.textcord.xyz/termux/termux-main: bad\n[*] (1) https://mirror.nevacloud.com/applications/termux/termux-main: bad\n[*] (1) https://mirrors.in.sahilister.net/termux/termux-main/: bad\n[*] (1) https://mirror.jeonnam.school/termux/termux-main: bad\n[*] (1) https://tmx.xvx.my.id/apt/termux-main: bad\n[*] (1) https://mirror.twds.com.tw/termux/termux-main: bad\n[*] (1) https://mirror.meowsmp.net/termux/termux-main: bad\n[*] (1) https://mirrors.nguyenhoang.cloud/termux/termux-main: bad\n[*] (1) https://mirrors.cbrx.io/apt/termux/termux-main: bad\n[*] (1) https://termux.niranjan.co/termux-main: bad\n[*] (1) https://mirror.albony.in/termux/termux-main: bad\n[*] (1) https://mirror.bardia.tech/termux/termux-main: bad\n[*] (1) https://mirrors.ravidwivedi.in/termux/termux-main: bad\n[*] (1) https://mirrors.cernet.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.aliyun.com/termux/termux-main: bad\n[*] (1) https://mirrors.bfsu.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.ustc.edu.cn/termux/termux-main: bad\n[*] (1) https://mirrors.tuna.tsinghua.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.nju.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.cqupt.edu.cn/termux/termux-main: bad\n[*] (1) https://mirror.nyist.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.hust.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.zju.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.sdu.edu.cn/termux/termux-main: bad\n[*] (1) https://mirror.sjtu.edu.cn/termux/termux-main/: bad\n[*] (1) https://mirror.iscas.ac.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.pku.edu.cn/termux/termux-main/: bad\n[*] (1) https://mirrors.sau.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.sustech.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://is.mirror.flokinet.net/termux/termux-main: bad\n[*] (1) https://termux.cdn.lumito.net/termux-main: bad\n[*] (1) https://mirror.accum.se/mirror/termux.dev/termux-main: bad\n[*] (1) https://termux.mentality.rip/termux-main: bad\n[*] (1) https://mirrors.de.sahilister.net/termux/termux-main: bad\n[*] (1) https://mirror.autkin.net/termux/termux-main: bad\n[*] (1) https://mirror.bouwhuis.network/termux/termux-main: bad\n[*] (1) https://mirror.termux.dev/termux-main: bad\n[*] (1) https://packages.termux.dev/apt/termux-main: bad\n[*] (1) https://termux.librehat.com/apt/termux-main: bad\n[*] (1) https://termux.3san.dev/termux/termux-main: bad\n[*] (1) https://mirror.leitecastro.com/termux/termux-main: bad\n[*] (4) https://grimler.se/termux/termux-main: bad\n[*] (1) https://nl.mirror.flokinet.net/termux/termux-main: bad\n[*] (1) https://mirrors.cfe.re/termux/termux-main: bad\n[*] (1) https://md.mirrors.hacktegic.com/termux/termux-main: bad\n[*] (1) https://mirror.polido.pt/termux/termux-main: bad\n[*] (1) https://mirrors.medzik.dev/termux/termux-main: bad\n[*] (1) https://ro.mirror.flokinet.net/termux/termux-main: bad\n[*] (1) https://mirror.sunred.org/termux/termux-main: bad\n[*] (1) https://ftp.agdsn.de/termux/termux-main: bad\n[*] (1) https://mirror.mwt.me/termux/main: bad\n[*] (1) https://ftp.fau.de/termux/termux-main: bad\n[*] (1) https://mirror.vern.cc/termux/termux-main: bad\n[*] (1) https://plug-mirror.rcac.purdue.edu/termux/termux-main: bad\n[*] (1) https://dl.kcubeterm.com/termux-main: bad\n[*] (1) https://termux.danyael.xyz/termux/termux-main: bad\n[*] (1) https://mirrors.utermux.dev/termux/termux-main: bad\n[*] (1) https://gnlug.org/pub/termux/termux-main: bad\n[*] (1) https://mirror.fcix.net/termux/termux-main: bad\n[*] (1) https://mirror.mwt.me/termux/main: bad\n[*] (1) https://mirror.csclub.uwaterloo.ca/termux/termux-main: bad\n[*] (1) https://mirror.quantum5.ca/termux/termux-main: bad\n[*] (1) https://mirrors.middlendian.com/termux/termux-main: bad\n[*] (1) https://repository.su/termux/termux-main/: bad\n[*] (1) http://mirror.mephi.ru/termux/termux-main: bad\nError: None of the mirrors are accessible\nbash: line 1: clang: command not found\nbash: line 1: clang: command not found\ncould not determine Android API from Termux clang target\n",
+      "import_names": [
+        "pydantic_core"
+      ],
+      "native_dependencies": [
+        "clang",
+        "rust"
+      ],
+      "native_languages": [
+        "Rust"
+      ],
+      "package": "pydantic-core",
+      "pypi_name": "pydantic-core",
+      "pypi_url": "https://pypi.org/project/pydantic-core/2.50.5/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d",
+      "source_url": "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [],
+      "version": "2.50.5"
+    },
+    {
+      "android_abi": "x86_64",
+      "architecture": "x86_64",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "maturin",
+      "build_id": "pydantic-core-2.50.5-cp314-x86_64-r1-run48768591130-try1",
+      "build_log": "/home/runner/work/android-wheels/android-wheels/build-output/pydantic-core-2.50.5-3.14-x86_64/build.log",
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:58:38+00:00",
+      "failure_details": "Termux Docker build failed (exit 1); see /home/runner/work/android-wheels/android-wheels/build-output/pydantic-core-2.50.5-3.14-x86_64/build.log\nrust (1.100.1) ...\nSetting up libpng (1.6.59) ...\nSetting up libpixman (0.46.4-1) ...\nSetting up libxdmcp (1.1.5-2) ...\nSetting up libgraphite (1.3.15) ...\nSetting up gdbm (1.26-1) ...\nSetting up libandroid-shmem (0.7) ...\nSetting up ndk-sysroot (30) ...\nSetting up libexpat (2.11.0) ...\nSetting up libsqlite (3.55.0) ...\nSetting up ttf-dejavu (2.37-8) ...\nSetting up libandroid-execinfo (0.1-3) ...\nSetting up libcrypt (0.2-6) ...\nSetting up ncurses-ui-libs (6.6.20260307+really6.5.20250830) ...\nSetting up xorg-util-macros (1.20.2) ...\nSetting up make (4.4.1-1) ...\nSetting up libxau (1.0.12-2) ...\nSetting up libcompiler-rt (21.1.8-3) ...\nSetting up rust-std-x86-64-linux-android (1.100.1) ...\nSetting up tcl (9.1.0) ...\nSetting up xorgproto (2026.1) ...\nSetting up libxcb (1.17.0-1) ...\nSetting up liblzo (2.10-5) ...\nSetting up python (3.14.10-2) ...\nSetting up libxml2 (2.15.4-1) ...\nSetting up brotli (1.2.1) ...\nSetting up python-ensurepip-wheels (3.14.10-2) ...\nSetting up libx11 (1.8.14) ...\nSetting up freetype (2.15.0) ...\nSetting up python-pip (26.3.1) ...\npip setup...\nWriting to /data/data/com.termux/files/usr/etc/pip.conf\nSetting up libllvm (21.1.8-3) ...\nSetting up libxext (1.3.7) ...\nSetting up glib (2.90.2) ...\nNo schema files found: doing nothing.\nSetting up fontconfig (2.18.4) ...\nSetting up libxss (1.2.5) ...\nSetting up lld (21.1.8-3) ...\nSetting up libxrender (0.9.13) ...\nSetting up pkg-config (0.29.2-3) ...\nSetting up llvm (21.1.8-3) ...\nSetting up libxft (2.3.9-1) ...\nSetting up libcairo (1.18.6) ...\nSetting up harfbuzz (15.2.0) ...\nSetting up clang (21.1.8-3) ...\nSetting up tk (9.1.0-1) ...\nSetting up python-tkinter (9.1.0-1) ...\nSetting up rust (1.100.1) ...\nCollecting termux-pip\n  Downloading termux_pip-0.1b19-py3-none-any.whl.metadata (3.1 kB)\nDownloading termux_pip-0.1b19-py3-none-any.whl (13 kB)\nInstalling collected packages: termux-pip\nSuccessfully installed termux-pip-0.1b19\n\u001b[94m[INFO]\u001b[0m Checking existing pip configuration...\n\u001b[94m[INFO]\u001b[0m Adding https://tpypi.loamfy-tools.workers.dev to configuration...\n\u001b[94m[INFO]\u001b[0m New extra-index-url list: https://tpypi.loamfy-tools.workers.dev\n\u001b[92m[SUCCESS]\u001b[0m Successfully updated pip configuration.\nLooking in indexes: https://pypi.org/simple, https://tpypi.loamfy-tools.workers.dev\nCollecting maturin<2,>=1.8\n  Downloading maturin-1.16.0-cp314-cp314-android_24_x86_64.whl (6.7 MB)\n     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 9.7 MB/s  0:00:01\nRequirement already satisfied: termux-pip[build] in /data/data/com.termux/files/usr/lib/python3.14/site-packages (0.1b19)\nCollecting packaging (from termux-pip[build])\n  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)\nCollecting unearth (from termux-pip[build])\n  Downloading unearth-0.19.0-py3-none-any.whl.metadata (3.8 kB)\nCollecting pyyaml (from termux-pip[build])\n  Downloading pyyaml-6.0.4-cp314-cp314-android_24_x86_64.whl (474 kB)\nCollecting wheel (from termux-pip[build])\n  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)\nCollecting tqdm (from termux-pip[build])\n  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)\nCollecting httpx2<3,>=2.0 (from unearth->termux-pip[build])\n  Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)\nCollecting anyio>=4.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)\nCollecting httpcore2==2.18.1 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)\nCollecting idna>=3.18 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)\nCollecting truststore>=0.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)\nCollecting h11>=0.16 (from httpcore2==2.18.1->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)\nCollecting typing_extensions>=4.16.0 (from anyio>=4.10->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)\nDownloading packaging-26.4-py3-none-any.whl (140 kB)\nDownloading tqdm-4.70.1-py3-none-any.whl (80 kB)\nDownloading unearth-0.19.0-py3-none-any.whl (49 kB)\nDownloading httpx2-2.18.1-py3-none-any.whl (99 kB)\nDownloading httpcore2-2.18.1-py3-none-any.whl (87 kB)\nDownloading anyio-4.16.0-py3-none-any.whl (134 kB)\nDownloading h11-0.16.0-py3-none-any.whl (37 kB)\nDownloading idna-3.22-py3-none-any.whl (70 kB)\nDownloading truststore-0.10.5-py3-none-any.whl (19 kB)\nDownloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)\nDownloading wheel-0.48.0-py3-none-any.whl (33 kB)\nInstalling collected packages: typing_extensions, truststore, tqdm, pyyaml, packaging, maturin, idna, h11, wheel, httpcore2, anyio, httpx2, unearth\n\nSuccessfully installed anyio-4.16.0 h11-0.16.0 httpcore2-2.18.1 httpx2-2.18.1 idna-3.22 maturin-1.16.0 packaging-26.4 pyyaml-6.0.4 tqdm-4.70.1 truststore-0.10.5 typing_extensions-4.16.0 unearth-0.19.0 wheel-0.48.0\nLooking in indexes: https://pypi.org/simple, https://tpypi.loamfy-tools.workers.dev\nProcessing ./source/pydantic_core-2.50.5.tar.gz\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: pydantic_core\n  Building wheel for pydantic_core (pyproject.toml): started\n  Building wheel for pydantic_core (pyproject.toml): still running...\n  Building wheel for pydantic_core (pyproject.toml): finished with status 'done'\n  Created wheel for pydantic_core: filename=pydantic_core-2.50.5-cp314-cp314-android_24_x86_64.whl size=2284595 sha256=c8c862ed00234ea36d5955f1a1a0ff32e01377e0d27d3a0ecfcd3dc38a167191\n  Stored in directory: /data/data/com.termux/files/home/.cache/pip/wheels/fd/2e/ef/9d66d0edeca7ad2d0cae632be25d5f1a093e27d3160c1ec74b\nSuccessfully built pydantic_core\n\u001b[94m[INFO]\u001b[0m Starting repair for: pydantic_core-2.50.5-cp314-cp314-android_24_x86_64.whl\nUnpacking to: /data/data/com.termux/files/usr/tmp/tmpiemnlvff/pydantic_core-2.50.5...OK\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/bin/tpip\", line 6, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/tpip/cli.py\", line 40, in main\n    run_repair(args.wheel, args.wheel_dir)\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/tpip/commands/repair.py\", line 76, in run_repair\n    needed_libs = _patchelf(['--print-needed', str(current_so)]).split('\\n')\n                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/tpip/commands/repair.py\", line 38, in _patchelf\n    return subprocess.run(['patchelf', '--page-size', '16384', *args], capture_output=True, text=True, check=True).stdout.strip()\n           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 555, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1039, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        pass_fds, cwd, env,\n                        ^^^^^^^^^^^^^^^^^^^\n    ...<5 lines>...\n                        gid, gids, uid, umask,\n                        ^^^^^^^^^^^^^^^^^^^^^^\n                        start_new_session, process_group)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1988, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'patchelf'\n",
+      "import_names": [
+        "pydantic_core"
+      ],
+      "native_dependencies": [
+        "clang",
+        "rust"
+      ],
+      "native_languages": [
+        "Rust"
+      ],
+      "package": "pydantic-core",
+      "pypi_name": "pydantic-core",
+      "pypi_url": "https://pypi.org/project/pydantic-core/2.50.5/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d",
+      "source_url": "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [],
+      "version": "2.50.5"
+    },
+    {
+      "android_abi": "arm64-v8a",
+      "architecture": "aarch64",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "setuptools",
+      "build_id": "pyyaml-6.0.4-cp314-aarch64-r1-run48768591130-try1",
+      "build_log": "/home/runner/work/android-wheels/android-wheels/build-output/pyyaml-6.0.4-3.14-aarch64/build.log",
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:59:01+00:00",
+      "failure_details": "Termux Docker build failed (exit 1); see /home/runner/work/android-wheels/android-wheels/build-output/pyyaml-6.0.4-3.14-aarch64/build.log\nnselected package python-ensurepip-wheels.\nPreparing to unpack .../39-python-ensurepip-wheels_3.14.10-2_all.deb ...\nUnpacking python-ensurepip-wheels (3.14.10-2) ...\nSelecting previously unselected package python-pip.\nPreparing to unpack .../40-python-pip_26.3.1_all.deb ...\nUnpacking python-pip (26.3.1) ...\nSelecting previously unselected package tcl.\nPreparing to unpack .../41-tcl_9.1.0_aarch64.deb ...\nUnpacking tcl (9.1.0) ...\nSelecting previously unselected package tk.\nPreparing to unpack .../42-tk_9.1.0-1_aarch64.deb ...\nUnpacking tk (9.1.0-1) ...\nSelecting previously unselected package python-tkinter.\nPreparing to unpack .../43-python-tkinter_9.1.0-1_aarch64.deb ...\nUnpacking python-tkinter (9.1.0-1) ...\nSetting up libpng (1.6.59) ...\nSetting up libpixman (0.46.4-1) ...\nSetting up libxdmcp (1.1.5-2) ...\nSetting up libgraphite (1.3.15) ...\nSetting up gdbm (1.26-1) ...\nSetting up libandroid-shmem (0.7) ...\nSetting up ndk-sysroot (30) ...\nSetting up libexpat (2.11.0) ...\nSetting up libsqlite (3.55.0) ...\nSetting up ttf-dejavu (2.37-8) ...\nSetting up libandroid-execinfo (0.1-3) ...\nSetting up libyaml (0.2.7) ...\nSetting up libcrypt (0.2-6) ...\nSetting up ncurses-ui-libs (6.6.20260307+really6.5.20250830) ...\nSetting up xorg-util-macros (1.20.2) ...\nSetting up make (4.4.1-1) ...\nSetting up libxau (1.0.12-2) ...\nSetting up libcompiler-rt (21.1.8-3) ...\nSetting up tcl (9.1.0) ...\nSetting up xorgproto (2026.1) ...\nSetting up libxcb (1.17.0-1) ...\nSetting up liblzo (2.10-5) ...\nSetting up python (3.14.10-2) ...\nSetting up libxml2 (2.15.4-1) ...\nSetting up brotli (1.2.1) ...\nSetting up python-ensurepip-wheels (3.14.10-2) ...\nSetting up libx11 (1.8.14) ...\nSetting up freetype (2.15.0) ...\nSetting up python-pip (26.3.1) ...\npip setup...\nWriting to /data/data/com.termux/files/usr/etc/pip.conf\nSetting up libllvm (21.1.8-3) ...\nSetting up libxext (1.3.7) ...\nSetting up glib (2.90.2) ...\nNo schema files found: doing nothing.\nSetting up fontconfig (2.18.4) ...\nSetting up libxss (1.2.5) ...\nSetting up lld (21.1.8-3) ...\nSetting up libxrender (0.9.13) ...\nSetting up pkg-config (0.29.2-3) ...\nSetting up llvm (21.1.8-3) ...\nSetting up libxft (2.3.9-1) ...\nSetting up libcairo (1.18.6) ...\nSetting up harfbuzz (15.2.0) ...\nSetting up clang (21.1.8-3) ...\nSetting up tk (9.1.0-1) ...\nSetting up python-tkinter (9.1.0-1) ...\nCollecting termux-pip\n  Downloading termux_pip-0.1b19-py3-none-any.whl.metadata (3.1 kB)\nDownloading termux_pip-0.1b19-py3-none-any.whl (13 kB)\nInstalling collected packages: termux-pip\nSuccessfully installed termux-pip-0.1b19\n\u001b[94m[INFO]\u001b[0m Checking existing pip configuration...\n\u001b[94m[INFO]\u001b[0m Adding https://tpypi.loamfy-tools.workers.dev to configuration...\n\u001b[94m[INFO]\u001b[0m New extra-index-url list: https://tpypi.loamfy-tools.workers.dev\n\u001b[92m[SUCCESS]\u001b[0m Successfully updated pip configuration.\nLooking in indexes: https://pypi.org/simple, https://tpypi.loamfy-tools.workers.dev\nCollecting setuptools>=68\n  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)\nCollecting wheel\n  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)\nCollecting Cython>=3.0\n  Downloading cython-3.3.2-py3-none-any.whl.metadata (5.0 kB)\nRequirement already satisfied: termux-pip[build] in /data/data/com.termux/files/usr/lib/python3.14/site-packages (0.1b19)\nCollecting packaging (from termux-pip[build])\n  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)\nCollecting unearth (from termux-pip[build])\n  Downloading unearth-0.19.0-py3-none-any.whl.metadata (3.8 kB)\nCollecting pyyaml (from termux-pip[build])\n  Downloading pyyaml-6.0.4-cp314-cp314-android_24_arm64_v8a.whl (466 kB)\nCollecting tqdm (from termux-pip[build])\n  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)\nCollecting httpx2<3,>=2.0 (from unearth->termux-pip[build])\n  Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)\nCollecting anyio>=4.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)\nCollecting httpcore2==2.18.1 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)\nCollecting idna>=3.18 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)\nCollecting truststore>=0.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)\nCollecting h11>=0.16 (from httpcore2==2.18.1->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)\nCollecting typing_extensions>=4.16.0 (from anyio>=4.10->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)\nDownloading setuptools-84.2.1-py3-none-any.whl (876 kB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 19.3 MB/s  0:00:00\nDownloading wheel-0.48.0-py3-none-any.whl (33 kB)\nDownloading cython-3.3.2-py3-none-any.whl (1.4 MB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 41.4 MB/s  0:00:00\nDownloading packaging-26.4-py3-none-any.whl (140 kB)\nDownloading tqdm-4.70.1-py3-none-any.whl (80 kB)\nDownloading unearth-0.19.0-py3-none-any.whl (49 kB)\nDownloading httpx2-2.18.1-py3-none-any.whl (99 kB)\nDownloading httpcore2-2.18.1-py3-none-any.whl (87 kB)\nDownloading anyio-4.16.0-py3-none-any.whl (134 kB)\nDownloading h11-0.16.0-py3-none-any.whl (37 kB)\nDownloading idna-3.22-py3-none-any.whl (70 kB)\nDownloading truststore-0.10.5-py3-none-any.whl (19 kB)\nDownloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)\nInstalling collected packages: typing_extensions, truststore, tqdm, setuptools, pyyaml, packaging, idna, h11, Cython, wheel, httpcore2, anyio, httpx2, unearth\n\nSuccessfully installed Cython-3.3.2 anyio-4.16.0 h11-0.16.0 httpcore2-2.18.1 httpx2-2.18.1 idna-3.22 packaging-26.4 pyyaml-6.0.4 setuptools-84.2.1 tqdm-4.70.1 truststore-0.10.5 typing_extensions-4.16.0 unearth-0.19.0 wheel-0.48.0\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json,os,platform,subprocess; json.dump({\"python\":platform.python_version(),\"machine\":platform.machine(),\"system\":platform.system(),\"android_api_level\":int(os.environ[\"ANDROID_API_LEVEL\"]),\"termux_packages\":subprocess.run([\"pkg\",\"list-installed\"],capture_output=True,text=True).stdout,\"clang\":subprocess.run([\"clang\",\"--version\"],capture_output=True,text=True).stdout.splitlines()[:1],\"cargo\":subprocess.run([\"cargo\",\"--version\"],capture_output=True,text=True).stdout.strip()},open(\"/work/out/build-environment.json\",\"w\"),indent=2)\n                                                                                                                                                                                                                                                                                                                                                                                                                   ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 555, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1039, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        pass_fds, cwd, env,\n                        ^^^^^^^^^^^^^^^^^^^\n    ...<5 lines>...\n                        gid, gids, uid, umask,\n                        ^^^^^^^^^^^^^^^^^^^^^^\n                        start_new_session, process_group)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1988, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'cargo'\n",
+      "import_names": [
+        "yaml"
+      ],
+      "native_dependencies": [
+        "clang",
+        "libyaml"
+      ],
+      "native_languages": [
+        "C",
+        "Cython"
+      ],
+      "package": "pyyaml",
+      "pypi_name": "PyYAML",
+      "pypi_url": "https://pypi.org/project/PyYAML/6.0.4/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a",
+      "source_url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [
+        "libyaml"
+      ],
+      "version": "6.0.4"
+    },
+    {
+      "android_abi": "armeabi-v7a",
+      "architecture": "arm",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "setuptools",
+      "build_id": "pyyaml-6.0.4-cp314-arm-r1-run48768591130-try1",
+      "build_log": "/home/runner/work/android-wheels/android-wheels/build-output/pyyaml-6.0.4-3.14-arm/build.log",
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:59:00+00:00",
+      "failure_details": "Termux Docker build failed (exit 23); see /home/runner/work/android-wheels/android-wheels/build-output/pyyaml-6.0.4-3.14-arm/build.log\nStarting fallback run of termux bootstrap second stage\n[*] Running termux bootstrap second stage\n[*] Running postinst maintainer scripts\n[*] Running 'coreutils' package postinst\n[*] Running 'less' package postinst\n[*] Running 'nano' package postinst\n[*] Running 'termux-exec' package postinst\ntermux-exec.postinst: Start\ntermux-exec.postinst: Setting primary Termux '$LD_PRELOAD' library\n/data/data/com.termux/files/usr/bin/getprop: 3: exec: /system/bin/getprop: not found\ntermux-exec.postinst: Failed to get android_build_version_sdk value from 'getprop': ''\ntermux-exec.postinst: Skipping setting primary Termux '$LD_PRELOAD' library as android_build_version_sdk value is not available\ntermux-exec.postinst: End\n[*] Running 'util-linux' package postinst\n[*] The termux bootstrap second stage completed successfully\nNo mirror or mirror group selected. You might want to select one by running 'termux-change-repo'\nTesting the available mirrors:\n[*] (10) https://packages-cf.termux.dev/apt/termux-main: ok\n[*] (1) https://mirror.freedif.org/termux/termux-main: ok\n[*] (1) https://linux.domainesia.com/applications/termux/termux-main: ok\n[*] (1) https://mirrors.saswata.cc/termux/termux-main: bad\n[*] (1) https://mirror.rinarin.dev/termux/termux-main: ok\n[*] (1) https://mirrors.krnk.org/apt/termux/termux-main: ok\n[*] (1) https://mirror.textcord.xyz/termux/termux-main: ok\n[*] (1) https://mirror.nevacloud.com/applications/termux/termux-main: ok\n[*] (1) https://mirrors.in.sahilister.net/termux/termux-main/: ok\n[*] (1) https://mirror.jeonnam.school/termux/termux-main: ok\n[*] (1) https://tmx.xvx.my.id/apt/termux-main: ok\n[*] (1) https://mirror.twds.com.tw/termux/termux-main: ok\n[*] (1) https://mirror.meowsmp.net/termux/termux-main: bad\n[*] (1) https://mirrors.nguyenhoang.cloud/termux/termux-main: ok\n[*] (1) https://mirrors.cbrx.io/apt/termux/termux-main: ok\n[*] (1) https://termux.niranjan.co/termux-main: ok\n[*] (1) https://mirror.albony.in/termux/termux-main: ok\n[*] (1) https://mirror.bardia.tech/termux/termux-main: bad\n[*] (1) https://mirrors.ravidwivedi.in/termux/termux-main: ok\n[*] (1) https://mirrors.cernet.edu.cn/termux/apt/termux-main: ok\n[*] (1) https://mirrors.aliyun.com/termux/termux-main: ok\n[*] (1) https://mirrors.bfsu.edu.cn/termux/apt/termux-main: ok\n[*] (1) https://mirrors.ustc.edu.cn/termux/termux-main: ok\n[*] (1) https://mirrors.tuna.tsinghua.edu.cn/termux/apt/termux-main: ok\n[*] (1) https://mirrors.nju.edu.cn/termux/apt/termux-main: ok\n[*] (1) https://mirrors.cqupt.edu.cn/termux/termux-main: bad\n[*] (1) https://mirror.nyist.edu.cn/termux/apt/termux-main: ok\n[*] (1) https://mirrors.hust.edu.cn/termux/apt/termux-main: ok\n[*] (1) https://mirrors.zju.edu.cn/termux/apt/termux-main: ok\n[*] (1) https://mirrors.sdu.edu.cn/termux/termux-main: ok\n[*] (1) https://mirror.sjtu.edu.cn/termux/termux-main/: ok\n[*] (1) https://mirror.iscas.ac.cn/termux/apt/termux-main: ok\n[*] (1) https://mirrors.pku.edu.cn/termux/termux-main/: ok\n[*] (1) https://mirrors.sau.edu.cn/termux/apt/termux-main: ok\n[*] (1) https://mirrors.sustech.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://is.mirror.flokinet.net/termux/termux-main: ok\n[*] (1) https://termux.cdn.lumito.net/termux-main: bad\n[*] (1) https://mirror.accum.se/mirror/termux.dev/termux-main: ok\n[*] (1) https://termux.mentality.rip/termux-main: bad\n[*] (1) https://mirrors.de.sahilister.net/termux/termux-main: ok\n[*] (1) https://mirror.autkin.net/termux/termux-main: ok\n[*] (1) https://mirror.bouwhuis.network/termux/termux-main: ok\n[*] (1) https://mirror.termux.dev/termux-main: bad\n[*] (1) https://packages.termux.dev/apt/termux-main: ok\n[*] (1) https://termux.librehat.com/apt/termux-main: ok\n[*] (1) https://termux.3san.dev/termux/termux-main: ok\n[*] (1) https://mirror.leitecastro.com/termux/termux-main: ok\n[*] (4) https://grimler.se/termux/termux-main: ok\n[*] (1) https://nl.mirror.flokinet.net/termux/termux-main: ok\n[*] (1) https://mirrors.cfe.re/termux/termux-main: bad\n[*] (1) https://md.mirrors.hacktegic.com/termux/termux-main: bad\n[*] (1) https://mirror.polido.pt/termux/termux-main: bad\n[*] (1) https://mirrors.medzik.dev/termux/termux-main: bad\n[*] (1) https://ro.mirror.flokinet.net/termux/termux-main: ok\n[*] (1) https://mirror.sunred.org/termux/termux-main: ok\n[*] (1) https://ftp.agdsn.de/termux/termux-main: ok\n[*] (1) https://mirror.mwt.me/termux/main: ok\n[*] (1) https://ftp.fau.de/termux/termux-main: ok\n[*] (1) https://mirror.vern.cc/termux/termux-main: bad\n[*] (1) https://plug-mirror.rcac.purdue.edu/termux/termux-main: ok\n[*] (1) https://dl.kcubeterm.com/termux-main: bad\n[*] (1) https://termux.danyael.xyz/termux/termux-main: ok\n[*] (1) https://mirrors.utermux.dev/termux/termux-main: ok\n[*] (1) https://gnlug.org/pub/termux/termux-main: ok\n[*] (1) https://mirror.fcix.net/termux/termux-main: ok\n[*] (1) https://mirror.mwt.me/termux/main: ok\n[*] (1) https://mirror.csclub.uwaterloo.ca/termux/termux-main: ok\n[*] (1) https://mirror.quantum5.ca/termux/termux-main: ok\n[*] (1) https://mirrors.middlendian.com/termux/termux-main: ok\n[*] (1) https://repository.su/termux/termux-main/: bad\n[*] (1) http://mirror.mephi.ru/termux/termux-main: ok\nPicking mirror: (45) /data/data/com.termux/files/usr/etc/termux/mirrors/europe/termux.librehat.com\n\nWARNING: apt does not have a stable CLI interface. Use with caution in scripts.\n\nGet:1 https://termux.librehat.com/apt/termux-main stable InRelease [14.0 kB]\nErr:2 https://termux.librehat.com/apt/termux-main stable/main arm Packages\n  404  Not Found [IP: 132.145.53.151 443]\nErr:2 https://termux.librehat.com/apt/termux-main stable/main arm Packages\n  404  Not Found [IP: 132.145.53.151 443]\nErr:2 https://termux.librehat.com/apt/termux-main stable/main arm Packages\n  404  Not Found [IP: 132.145.53.151 443]\nFetched 14.0 kB in 5s (2880 B/s)\nReading package lists...\nE: Failed to fetch https://termux.librehat.com/apt/termux-main/dists/stable/main/binary-arm/Packages  404  Not Found [IP: 132.145.53.151 443]\nE: Some index files failed to download. They have been ignored, or old ones used instead.\n/data/data/com.termux/files/usr/bin/bash: line 1: clang: command not found\n/data/data/com.termux/files/usr/bin/bash: line 1: clang: command not found\ncould not determine Android API from Termux clang target\n",
+      "import_names": [
+        "yaml"
+      ],
+      "native_dependencies": [
+        "clang",
+        "libyaml"
+      ],
+      "native_languages": [
+        "C",
+        "Cython"
+      ],
+      "package": "pyyaml",
+      "pypi_name": "PyYAML",
+      "pypi_url": "https://pypi.org/project/PyYAML/6.0.4/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a",
+      "source_url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [
+        "libyaml"
+      ],
+      "version": "6.0.4"
+    },
+    {
+      "android_abi": "x86",
+      "architecture": "i686",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "setuptools",
+      "build_id": "pyyaml-6.0.4-cp314-i686-r1-run48768591130-try1",
+      "build_log": "/home/runner/work/android-wheels/android-wheels/build-output/pyyaml-6.0.4-3.14-i686/build.log",
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:58:40+00:00",
+      "failure_details": "Termux Docker build failed (exit 23); see /home/runner/work/android-wheels/android-wheels/build-output/pyyaml-6.0.4-3.14-i686/build.log\nStarting fallback run of termux bootstrap second stage\n[*] Running termux bootstrap second stage\n[*] Running postinst maintainer scripts\n[*] Running 'coreutils' package postinst\n[*] Running 'less' package postinst\n[*] Running 'nano' package postinst\n[*] Running 'termux-exec' package postinst\ntermux-exec.postinst: Start\ntermux-exec.postinst: Setting primary Termux '$LD_PRELOAD' library\n/data/data/com.termux/files/usr/bin/getprop: 3: exec: /system/bin/getprop: not found\ntermux-exec.postinst: Failed to get android_build_version_sdk value from 'getprop': ''\ntermux-exec.postinst: Skipping setting primary Termux '$LD_PRELOAD' library as android_build_version_sdk value is not available\ntermux-exec.postinst: End\n[*] Running 'util-linux' package postinst\n[*] The termux bootstrap second stage completed successfully\nNo mirror or mirror group selected. You might want to select one by running 'termux-change-repo'\nTesting the available mirrors:\n[*] (10) https://packages-cf.termux.dev/apt/termux-main: bad\n[*] (1) https://mirror.freedif.org/termux/termux-main: bad\n[*] (1) https://linux.domainesia.com/applications/termux/termux-main: bad\n[*] (1) https://mirrors.saswata.cc/termux/termux-main: bad\n[*] (1) https://mirror.rinarin.dev/termux/termux-main: bad\n[*] (1) https://mirrors.krnk.org/apt/termux/termux-main: bad\n[*] (1) https://mirror.textcord.xyz/termux/termux-main: bad\n[*] (1) https://mirror.nevacloud.com/applications/termux/termux-main: bad\n[*] (1) https://mirrors.in.sahilister.net/termux/termux-main/: bad\n[*] (1) https://mirror.jeonnam.school/termux/termux-main: bad\n[*] (1) https://tmx.xvx.my.id/apt/termux-main: bad\n[*] (1) https://mirror.twds.com.tw/termux/termux-main: bad\n[*] (1) https://mirror.meowsmp.net/termux/termux-main: bad\n[*] (1) https://mirrors.nguyenhoang.cloud/termux/termux-main: bad\n[*] (1) https://mirrors.cbrx.io/apt/termux/termux-main: bad\n[*] (1) https://termux.niranjan.co/termux-main: bad\n[*] (1) https://mirror.albony.in/termux/termux-main: bad\n[*] (1) https://mirror.bardia.tech/termux/termux-main: bad\n[*] (1) https://mirrors.ravidwivedi.in/termux/termux-main: bad\n[*] (1) https://mirrors.cernet.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.aliyun.com/termux/termux-main: bad\n[*] (1) https://mirrors.bfsu.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.ustc.edu.cn/termux/termux-main: bad\n[*] (1) https://mirrors.tuna.tsinghua.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.nju.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.cqupt.edu.cn/termux/termux-main: bad\n[*] (1) https://mirror.nyist.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.hust.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.zju.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.sdu.edu.cn/termux/termux-main: bad\n[*] (1) https://mirror.sjtu.edu.cn/termux/termux-main/: bad\n[*] (1) https://mirror.iscas.ac.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.pku.edu.cn/termux/termux-main/: bad\n[*] (1) https://mirrors.sau.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://mirrors.sustech.edu.cn/termux/apt/termux-main: bad\n[*] (1) https://is.mirror.flokinet.net/termux/termux-main: bad\n[*] (1) https://termux.cdn.lumito.net/termux-main: bad\n[*] (1) https://mirror.accum.se/mirror/termux.dev/termux-main: bad\n[*] (1) https://termux.mentality.rip/termux-main: bad\n[*] (1) https://mirrors.de.sahilister.net/termux/termux-main: bad\n[*] (1) https://mirror.autkin.net/termux/termux-main: bad\n[*] (1) https://mirror.bouwhuis.network/termux/termux-main: bad\n[*] (1) https://mirror.termux.dev/termux-main: bad\n[*] (1) https://packages.termux.dev/apt/termux-main: bad\n[*] (1) https://termux.librehat.com/apt/termux-main: bad\n[*] (1) https://termux.3san.dev/termux/termux-main: bad\n[*] (1) https://mirror.leitecastro.com/termux/termux-main: bad\n[*] (4) https://grimler.se/termux/termux-main: bad\n[*] (1) https://nl.mirror.flokinet.net/termux/termux-main: bad\n[*] (1) https://mirrors.cfe.re/termux/termux-main: bad\n[*] (1) https://md.mirrors.hacktegic.com/termux/termux-main: bad\n[*] (1) https://mirror.polido.pt/termux/termux-main: bad\n[*] (1) https://mirrors.medzik.dev/termux/termux-main: bad\n[*] (1) https://ro.mirror.flokinet.net/termux/termux-main: bad\n[*] (1) https://mirror.sunred.org/termux/termux-main: bad\n[*] (1) https://ftp.agdsn.de/termux/termux-main: bad\n[*] (1) https://mirror.mwt.me/termux/main: bad\n[*] (1) https://ftp.fau.de/termux/termux-main: bad\n[*] (1) https://mirror.vern.cc/termux/termux-main: bad\n[*] (1) https://plug-mirror.rcac.purdue.edu/termux/termux-main: bad\n[*] (1) https://dl.kcubeterm.com/termux-main: bad\n[*] (1) https://termux.danyael.xyz/termux/termux-main: bad\n[*] (1) https://mirrors.utermux.dev/termux/termux-main: bad\n[*] (1) https://gnlug.org/pub/termux/termux-main: bad\n[*] (1) https://mirror.fcix.net/termux/termux-main: bad\n[*] (1) https://mirror.mwt.me/termux/main: bad\n[*] (1) https://mirror.csclub.uwaterloo.ca/termux/termux-main: bad\n[*] (1) https://mirror.quantum5.ca/termux/termux-main: bad\n[*] (1) https://mirrors.middlendian.com/termux/termux-main: bad\n[*] (1) https://repository.su/termux/termux-main/: bad\n[*] (1) http://mirror.mephi.ru/termux/termux-main: bad\nError: None of the mirrors are accessible\nbash: line 1: clang: command not found\nbash: line 1: clang: command not found\ncould not determine Android API from Termux clang target\n",
+      "import_names": [
+        "yaml"
+      ],
+      "native_dependencies": [
+        "clang",
+        "libyaml"
+      ],
+      "native_languages": [
+        "C",
+        "Cython"
+      ],
+      "package": "pyyaml",
+      "pypi_name": "PyYAML",
+      "pypi_url": "https://pypi.org/project/PyYAML/6.0.4/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a",
+      "source_url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [
+        "libyaml"
+      ],
+      "version": "6.0.4"
+    },
+    {
+      "android_abi": "arm64-v8a",
+      "architecture": "aarch64",
+      "archived_at": "2026-12-11T11:28:35+00:00",
+      "build_backend": "meson-python",
+      "build_id": "scipy-1.18.1-cp314-aarch64-r1-run48768591130-try1",
+      "build_log": "/home/runner/work/android-wheels/android-wheels/build-output/scipy-1.18.1-3.14-aarch64/build.log",
+      "build_logs_reference": "https://github.com/bytefuserdev/android-wheels/actions/runs/48768591130",
+      "build_revision": 1,
+      "build_timestamp": "2026-12-11T10:58:53+00:00",
+      "failure_details": "Termux Docker build failed (exit 1); see /home/runner/work/android-wheels/android-wheels/build-output/scipy-1.18.1-3.14-aarch64/build.log\ning iso_fortran_env.mod...\nGenerating __ppc_intrinsics.mod...\nGenerating mma.mod...\nSetting up tk (9.1.0-1) ...\nSetting up python-tkinter (9.1.0-1) ...\nCollecting termux-pip\n  Downloading termux_pip-0.1b19-py3-none-any.whl.metadata (3.1 kB)\nDownloading termux_pip-0.1b19-py3-none-any.whl (13 kB)\nInstalling collected packages: termux-pip\nSuccessfully installed termux-pip-0.1b19\n\u001b[94m[INFO]\u001b[0m Checking existing pip configuration...\n\u001b[94m[INFO]\u001b[0m Adding https://tpypi.loamfy-tools.workers.dev to configuration...\n\u001b[94m[INFO]\u001b[0m New extra-index-url list: https://tpypi.loamfy-tools.workers.dev\n\u001b[92m[SUCCESS]\u001b[0m Successfully updated pip configuration.\nLooking in indexes: https://pypi.org/simple, https://tpypi.loamfy-tools.workers.dev\nCollecting meson-python>=0.15\n  Downloading meson_python-0.22.1-py3-none-any.whl.metadata (2.1 kB)\nCollecting Cython>=3.0\n  Downloading cython-3.3.2-py3-none-any.whl.metadata (5.0 kB)\nCollecting pythran\n  Downloading pythran-0.19.0-py3-none-any.whl.metadata (8.0 kB)\nCollecting pybind11\n  Downloading pybind11-3.1.0-py3-none-any.whl.metadata (10 kB)\nCollecting ninja\n  Downloading ninja-1.13.2-py3-none-android_24_arm64_v8a.whl (142 kB)\nCollecting build\n  Downloading build-1.6.1-py3-none-any.whl.metadata (5.6 kB)\nCollecting wheel\n  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)\nRequirement already satisfied: termux-pip[build] in /data/data/com.termux/files/usr/lib/python3.14/site-packages (0.1b19)\nCollecting packaging (from termux-pip[build])\n  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)\nCollecting unearth (from termux-pip[build])\n  Downloading unearth-0.19.0-py3-none-any.whl.metadata (3.8 kB)\nCollecting pyyaml (from termux-pip[build])\n  Downloading pyyaml-6.0.4-cp314-cp314-android_24_arm64_v8a.whl (466 kB)\nCollecting tqdm (from termux-pip[build])\n  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)\nCollecting meson>=1.2.3 (from meson-python>=0.15)\n  Downloading meson-1.12.1-py3-none-any.whl.metadata (1.7 kB)\nCollecting pyproject-metadata>=0.9.0 (from meson-python>=0.15)\n  Downloading pyproject_metadata-0.12.1-py3-none-any.whl.metadata (6.5 kB)\nCollecting ply>=3.4 (from pythran)\n  Downloading ply-3.11-py2.py3-none-any.whl.metadata (844 bytes)\nCollecting setuptools (from pythran)\n  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)\nCollecting gast~=0.7.0 (from pythran)\n  Downloading gast-0.7.0-py3-none-any.whl.metadata (1.5 kB)\nRequirement already satisfied: numpy in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from pythran) (2.5.5)\nCollecting beniget~=0.5.0 (from pythran)\n  Downloading beniget-0.5.1-py3-none-any.whl.metadata (1.0 kB)\nCollecting pyproject_hooks (from build)\n  Downloading pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)\nCollecting httpx2<3,>=2.0 (from unearth->termux-pip[build])\n  Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)\nCollecting anyio>=4.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)\nCollecting httpcore2==2.18.1 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)\nCollecting idna>=3.18 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)\nCollecting truststore>=0.10 (from httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)\nCollecting h11>=0.16 (from httpcore2==2.18.1->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)\nCollecting typing_extensions>=4.16.0 (from anyio>=4.10->httpx2<3,>=2.0->unearth->termux-pip[build])\n  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)\nDownloading meson_python-0.22.1-py3-none-any.whl (31 kB)\nDownloading cython-3.3.2-py3-none-any.whl (1.4 MB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 20.1 MB/s  0:00:00\nDownloading pythran-0.19.0-py3-none-any.whl (4.4 MB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 44.5 MB/s  0:00:00\nDownloading beniget-0.5.1-py3-none-any.whl (21 kB)\nDownloading gast-0.7.0-py3-none-any.whl (22 kB)\nDownloading pybind11-3.1.0-py3-none-any.whl (319 kB)\nDownloading build-1.6.1-py3-none-any.whl (31 kB)\nDownloading wheel-0.48.0-py3-none-any.whl (33 kB)\nDownloading meson-1.12.1-py3-none-any.whl (1.1 MB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.1/1.1 MB 29.5 MB/s  0:00:00\nDownloading packaging-26.4-py3-none-any.whl (140 kB)\nDownloading ply-3.11-py2.py3-none-any.whl (49 kB)\nDownloading pyproject_metadata-0.12.1-py3-none-any.whl (23 kB)\nDownloading pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)\nDownloading setuptools-84.2.1-py3-none-any.whl (876 kB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 24.7 MB/s  0:00:00\nDownloading tqdm-4.70.1-py3-none-any.whl (80 kB)\nDownloading unearth-0.19.0-py3-none-any.whl (49 kB)\nDownloading httpx2-2.18.1-py3-none-any.whl (99 kB)\nDownloading httpcore2-2.18.1-py3-none-any.whl (87 kB)\nDownloading anyio-4.16.0-py3-none-any.whl (134 kB)\nDownloading h11-0.16.0-py3-none-any.whl (37 kB)\nDownloading idna-3.22-py3-none-any.whl (70 kB)\nDownloading truststore-0.10.5-py3-none-any.whl (19 kB)\nDownloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)\nInstalling collected packages: ply, typing_extensions, truststore, tqdm, setuptools, pyyaml, pyproject_hooks, pybind11, packaging, ninja, meson, idna, h11, gast, Cython, wheel, pyproject-metadata, httpcore2, build, beniget, anyio, pythran, meson-python, httpx2, unearth\n\nSuccessfully installed Cython-3.3.2 anyio-4.16.0 beniget-0.5.1 build-1.6.1 gast-0.7.0 h11-0.16.0 httpcore2-2.18.1 httpx2-2.18.1 idna-3.22 meson-1.12.1 meson-python-0.22.1 ninja-1.13.2 packaging-26.4 ply-3.11 pybind11-3.1.0 pyproject-metadata-0.12.1 pyproject_hooks-1.3.3 pythran-0.19.0 pyyaml-6.0.4 setuptools-84.2.1 tqdm-4.70.1 truststore-0.10.5 typing_extensions-4.16.0 unearth-0.19.0 wheel-0.48.0\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import json,os,platform,subprocess; json.dump({\"python\":platform.python_version(),\"machine\":platform.machine(),\"system\":platform.system(),\"android_api_level\":int(os.environ[\"ANDROID_API_LEVEL\"]),\"termux_packages\":subprocess.run([\"pkg\",\"list-installed\"],capture_output=True,text=True).stdout,\"clang\":subprocess.run([\"clang\",\"--version\"],capture_output=True,text=True).stdout.splitlines()[:1],\"cargo\":subprocess.run([\"cargo\",\"--version\"],capture_output=True,text=True).stdout.strip()},open(\"/work/out/build-environment.json\",\"w\"),indent=2)\n                                                                                                                                                                                                                                                                                                                                                                                                                   ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 555, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1039, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        pass_fds, cwd, env,\n                        ^^^^^^^^^^^^^^^^^^^\n    ...<5 lines>...\n                        gid, gids, uid, umask,\n                        ^^^^^^^^^^^^^^^^^^^^^^\n                        start_new_session, process_group)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/subprocess.py\", line 1988, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'cargo'\n",
+      "import_names": [
+        "scipy"
+      ],
+      "native_dependencies": [
+        "clang",
+        "flang",
+        "libopenblas",
+        "pkg-config",
+        "python-numpy"
+      ],
+      "native_languages": [
+        "C",
+        "C++",
+        "Fortran",
+        "Cython"
+      ],
+      "package": "scipy",
+      "pypi_name": "scipy",
+      "pypi_url": "https://pypi.org/project/scipy/1.18.1/",
+      "python_abi": "cp314",
+      "python_version": "3.14",
+      "source_commit": null,
+      "source_inspection": null,
+      "source_sha256": "52c4b7422442aba924d03ad4019852b08a92e64ea187b933135687bfe2747307",
+      "source_url": "https://files.pythonhosted.org/packages/7e/74/66de6258867beb2ef08f35f9f2ac017a52cacd5081714d239ff1a442d458/scipy-1.18.1.tar.gz",
+      "status": "failed",
+      "validation_system_dependencies": [
+        "python-numpy",
+        "libopenblas"
+      ],
+      "version": "1.18.1"
+    }
+  ]
 }

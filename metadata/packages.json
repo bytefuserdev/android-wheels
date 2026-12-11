@@ -105,8 +105,10 @@
       "versions": []
     },
     "numpy": {
-      "status": "candidate",
-      "versions": []
+      "status": "archived",
+      "versions": [
+        "2.5.5"
+      ]
     },
     "onnx": {
       "status": "candidate",
@@ -157,8 +159,10 @@
       "versions": []
     },
     "pydantic-core": {
-      "status": "candidate",
-      "versions": []
+      "status": "archived",
+      "versions": [
+        "2.50.5"
+      ]
     },
     "pymongo": {
       "status": "candidate",
@@ -173,8 +177,10 @@
       "versions": []
     },
     "pyyaml": {
-      "status": "candidate",
-      "versions": []
+      "status": "archived",
+      "versions": [
+        "6.0.4"
+      ]
     },
     "pyzmq": {
       "status": "candidate",
@@ -205,8 +211,10 @@
       "versions": []
     },
     "scipy": {
-      "status": "candidate",
-      "versions": []
+      "status": "archived",
+      "versions": [
+        "1.18.1"
+      ]
     },
     "sentencepiece": {
       "status": "candidate",

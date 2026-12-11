@@ -1,0 +1,154 @@
+{
+  "runs": [
+    {
+      "entries": [
+        {
+          "abi_tag": "cp314",
+          "architecture": "aarch64",
+          "package": "numpy",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "2.5.5"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "arm",
+          "package": "numpy",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "2.5.5"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "x86_64",
+          "package": "numpy",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "2.5.5"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "i686",
+          "package": "numpy",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "2.5.5"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "aarch64",
+          "package": "pydantic-core",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "2.50.5"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "arm",
+          "package": "pydantic-core",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "2.50.5"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "x86_64",
+          "package": "pydantic-core",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "2.50.5"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "i686",
+          "package": "pydantic-core",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "2.50.5"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "aarch64",
+          "package": "pyyaml",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "6.0.4"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "arm",
+          "package": "pyyaml",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "6.0.4"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "x86_64",
+          "package": "pyyaml",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "6.0.4"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "i686",
+          "package": "pyyaml",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "6.0.4"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "aarch64",
+          "package": "scipy",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "1.18.1"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "arm",
+          "package": "scipy",
+          "python_version": "3.14",
+          "skip_reason": "excluded by package recipe",
+          "status": "skipped",
+          "version": "1.18.1"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "x86_64",
+          "package": "scipy",
+          "python_version": "3.14",
+          "skip_reason": null,
+          "status": "scheduled",
+          "version": "1.18.1"
+        },
+        {
+          "abi_tag": "cp314",
+          "architecture": "i686",
+          "package": "scipy",
+          "python_version": "3.14",
+          "skip_reason": "excluded by package recipe",
+          "status": "skipped",
+          "version": "1.18.1"
+        }
+      ],
+      "generated_at": "2026-12-11T10:58:29+00:00",
+      "run_id": "48768591130"
+    }
+  ]
+}

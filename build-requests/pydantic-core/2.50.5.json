@@ -1,4 +1,5 @@
 {
+  "completed_at": null,
   "created_at": "2026-12-11T10:20:56+00:00",
   "package": "pydantic-core",
   "recipe": "/home/runner/work/android-wheels/android-wheels/recipes/pydantic-core.yaml",
@@ -20,6 +21,6 @@
   },
   "source_sha256": "1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d",
   "source_url": "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz",
-  "status": "awaiting_review",
+  "status": "partial",
   "version": "2.50.5"
 }

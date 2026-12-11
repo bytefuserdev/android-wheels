@@ -1,4 +1,5 @@
 {
+  "completed_at": null,
   "created_at": "2026-12-11T10:20:56+00:00",
   "package": "pyyaml",
   "recipe": "/home/runner/work/android-wheels/android-wheels/recipes/pyyaml.yaml",
@@ -21,6 +22,6 @@
   },
   "source_sha256": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a",
   "source_url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
-  "status": "awaiting_review",
+  "status": "partial",
   "version": "6.0.4"
 }
