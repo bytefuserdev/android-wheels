@@ -1,6 +1,44 @@
 {
-  "detected_at": null,
-  "ever_detected": [],
-  "source": null,
-  "supported": []
+  "detected_at": "2026-12-11T09:52:23+00:00",
+  "discontinued_abis": [],
+  "ever_detected": [
+    {
+      "abi_tag": "cp314",
+      "architectures": [
+        "aarch64",
+        "arm",
+        "x86_64",
+        "i686"
+      ],
+      "cpython_version": "3.14",
+      "definition_url": "https://raw.githubusercontent.com/termux/termux-packages/master/packages/python/build.sh",
+      "detected_at": "2026-12-11T09:52:23+00:00",
+      "package_version": "3.14.10",
+      "repository_url": "https://packages.termux.dev/apt/termux-main/dists/stable/main/binary-{arch}/Packages"
+    }
+  ],
+  "newly_supported_abis": [
+    "cp314"
+  ],
+  "source": {
+    "manual_override": false,
+    "package_repository": "https://packages.termux.dev/apt/termux-main/dists/stable/main/binary-{arch}/Packages",
+    "termux_python_build_definition": "https://raw.githubusercontent.com/termux/termux-packages/master/packages/python/build.sh"
+  },
+  "supported": [
+    {
+      "abi_tag": "cp314",
+      "architectures": [
+        "aarch64",
+        "arm",
+        "x86_64",
+        "i686"
+      ],
+      "cpython_version": "3.14",
+      "definition_url": "https://raw.githubusercontent.com/termux/termux-packages/master/packages/python/build.sh",
+      "detected_at": "2026-12-11T09:52:23+00:00",
+      "package_version": "3.14.10",
+      "repository_url": "https://packages.termux.dev/apt/termux-main/dists/stable/main/binary-{arch}/Packages"
+    }
+  ]
 }
