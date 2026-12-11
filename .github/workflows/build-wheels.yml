@@ -1,0 +1,125 @@
+name: Build Termux wheels
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "build-requests/**"
+      - "recipes/**"
+  workflow_dispatch:
+    inputs:
+      package:
+        description: "Recipe/archive package name; blank selects pending requests"
+        required: false
+        type: string
+      version:
+        description: "Release version; supports historical manual builds"
+        required: false
+        type: string
+      architecture:
+        description: "Optional architecture filter"
+        required: false
+        type: choice
+        options: ["", aarch64, arm, x86_64, i686]
+      python_version:
+        description: "Optional currently detected CPython version, for example 3.14"
+        required: false
+        type: string
+      build_revision:
+        description: "Positive revision for a retry or corrected build"
+        required: false
+        default: "1"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-wheels-build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+      has_jobs: ${{ steps.matrix.outputs.has_jobs }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - id: matrix
+        name: Generate matrix from detected Termux Python metadata and reviewed recipes
+        env:
+          PACKAGE: ${{ inputs.package }}
+          VERSION: ${{ inputs.version }}
+          ARCHITECTURE: ${{ inputs.architecture }}
+          PYTHON_VERSION: ${{ inputs.python_version }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          args=()
+          [[ -n "$PACKAGE" ]] && args+=(--package "$PACKAGE")
+          [[ -n "$VERSION" ]] && args+=(--version "$VERSION")
+          [[ -n "$ARCHITECTURE" ]] && args+=(--architecture "$ARCHITECTURE")
+          [[ -n "$PYTHON_VERSION" ]] && args+=(--python-version "$PYTHON_VERSION")
+          python -m android_wheels.cli matrix "${args[@]}" --run-id "$RUN_ID" --github-output "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: wheels-matrix-${{ github.run_id }}-${{ github.run_attempt }}
+          path: metadata/last-build-matrix.json
+          if-no-files-found: error
+          retention-days: 14
+
+  build:
+    needs: prepare
+    if: needs.prepare.outputs.has_jobs == 'true'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Configure QEMU as documented by Termux Docker
+        if: matrix.architecture == 'aarch64' || matrix.architecture == 'arm'
+        run: docker run --rm --privileged aptman/qus -s -- -p aarch64 arm
+      - run: python -m pip install -e .
+      - name: Build in architecture-specific Termux Docker
+        env:
+          PACKAGE: ${{ matrix.package }}
+          VERSION: ${{ matrix.version }}
+          ARCHITECTURE: ${{ matrix.architecture }}
+          PYTHON_VERSION: ${{ matrix.python_version }}
+          ABI_TAG: ${{ matrix.abi_tag }}
+          BUILD_REVISION: ${{ inputs.build_revision || '1' }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          status=0
+          python -m android_wheels.cli build \
+            --package "$PACKAGE" --version "$VERSION" --architecture "$ARCHITECTURE" \
+            --python-version "$PYTHON_VERSION" --abi-tag "$ABI_TAG" \
+            --revision "$BUILD_REVISION" --run-id "$RUN_ID" --run-attempt "$RUN_ATTEMPT" \
+            --report build-report.json || status=$?
+          mkdir -p artifact
+          if [[ -f build-report.json ]]; then cp build-report.json artifact/; fi
+          output="build-output/$PACKAGE-$VERSION-$PYTHON_VERSION-$ARCHITECTURE"
+          if compgen -G "$output/out/*.whl" > /dev/null; then cp "$output"/out/*.whl artifact/; fi
+          if [[ -f "$output/build.log" ]]; then cp "$output/build.log" artifact/; fi
+          if [[ -f "$output/out/build-environment.json" ]]; then cp "$output/out/build-environment.json" artifact/; fi
+          exit "$status"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: wheels-${{ matrix.package }}-${{ matrix.version }}-${{ matrix.architecture }}-${{ matrix.abi_tag }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifact/
+          if-no-files-found: ignore
+          retention-days: 14

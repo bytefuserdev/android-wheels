@@ -1,0 +1,280 @@
+{
+  "packages": {
+    "aiohttp": {
+      "status": "candidate",
+      "versions": []
+    },
+    "annoy": {
+      "status": "candidate",
+      "versions": []
+    },
+    "argon2-cffi-bindings": {
+      "status": "candidate",
+      "versions": []
+    },
+    "bcrypt": {
+      "status": "candidate",
+      "versions": []
+    },
+    "blake3": {
+      "status": "candidate",
+      "versions": []
+    },
+    "brotli": {
+      "status": "candidate",
+      "versions": []
+    },
+    "catboost": {
+      "status": "experimental",
+      "versions": []
+    },
+    "cffi": {
+      "status": "candidate",
+      "versions": []
+    },
+    "cryptography": {
+      "status": "candidate",
+      "versions": []
+    },
+    "duckdb": {
+      "status": "candidate",
+      "versions": []
+    },
+    "faiss-cpu": {
+      "status": "experimental",
+      "versions": []
+    },
+    "greenlet": {
+      "status": "candidate",
+      "versions": []
+    },
+    "grpcio": {
+      "status": "candidate",
+      "versions": []
+    },
+    "h5py": {
+      "status": "candidate",
+      "versions": []
+    },
+    "hnswlib": {
+      "status": "candidate",
+      "versions": []
+    },
+    "imageio-ffmpeg": {
+      "status": "candidate",
+      "versions": []
+    },
+    "jiter": {
+      "status": "candidate",
+      "versions": []
+    },
+    "lightgbm": {
+      "status": "experimental",
+      "versions": []
+    },
+    "llvmlite": {
+      "status": "candidate",
+      "versions": []
+    },
+    "lxml": {
+      "status": "candidate",
+      "versions": []
+    },
+    "matplotlib": {
+      "status": "candidate",
+      "versions": []
+    },
+    "maturin": {
+      "status": "candidate",
+      "versions": []
+    },
+    "msgpack": {
+      "status": "candidate",
+      "versions": []
+    },
+    "multidict": {
+      "status": "candidate",
+      "versions": []
+    },
+    "mysqlclient": {
+      "status": "candidate",
+      "versions": []
+    },
+    "numba": {
+      "status": "candidate",
+      "versions": []
+    },
+    "numpy": {
+      "status": "candidate",
+      "versions": []
+    },
+    "onnx": {
+      "status": "candidate",
+      "versions": []
+    },
+    "onnxruntime": {
+      "status": "experimental",
+      "versions": []
+    },
+    "opencv-python": {
+      "status": "candidate",
+      "versions": []
+    },
+    "orjson": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pandas": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pillow": {
+      "status": "candidate",
+      "versions": []
+    },
+    "psutil": {
+      "status": "candidate",
+      "versions": []
+    },
+    "psycopg": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pyarrow": {
+      "status": "experimental",
+      "versions": []
+    },
+    "pycryptodome": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pycurl": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pydantic": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pydantic-core": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pymongo": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pynacl": {
+      "status": "candidate",
+      "versions": []
+    },
+    "python-rapidjson": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pyyaml": {
+      "status": "candidate",
+      "versions": []
+    },
+    "pyzmq": {
+      "status": "candidate",
+      "versions": []
+    },
+    "regex": {
+      "status": "candidate",
+      "versions": []
+    },
+    "rpds-py": {
+      "status": "candidate",
+      "versions": []
+    },
+    "ruff": {
+      "status": "candidate",
+      "versions": []
+    },
+    "safetensors": {
+      "status": "candidate",
+      "versions": []
+    },
+    "scikit-image": {
+      "status": "candidate",
+      "versions": []
+    },
+    "scikit-learn": {
+      "status": "candidate",
+      "versions": []
+    },
+    "scipy": {
+      "status": "candidate",
+      "versions": []
+    },
+    "sentencepiece": {
+      "status": "candidate",
+      "versions": []
+    },
+    "shapely": {
+      "status": "candidate",
+      "versions": []
+    },
+    "soundfile": {
+      "status": "candidate",
+      "versions": []
+    },
+    "statsmodels": {
+      "status": "candidate",
+      "versions": []
+    },
+    "tiktoken": {
+      "status": "candidate",
+      "versions": []
+    },
+    "tokenizers": {
+      "status": "candidate",
+      "versions": []
+    },
+    "torch": {
+      "status": "experimental",
+      "versions": []
+    },
+    "torchaudio": {
+      "status": "experimental",
+      "versions": []
+    },
+    "torchvision": {
+      "status": "experimental",
+      "versions": []
+    },
+    "ujson": {
+      "status": "candidate",
+      "versions": []
+    },
+    "uv": {
+      "status": "candidate",
+      "versions": []
+    },
+    "uvloop": {
+      "status": "candidate",
+      "versions": []
+    },
+    "watchfiles": {
+      "status": "candidate",
+      "versions": []
+    },
+    "xgboost": {
+      "status": "experimental",
+      "versions": []
+    },
+    "xxhash": {
+      "status": "candidate",
+      "versions": []
+    },
+    "yarl": {
+      "status": "candidate",
+      "versions": []
+    },
+    "zstandard": {
+      "status": "candidate",
+      "versions": []
+    }
+  }
+}

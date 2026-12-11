@@ -1,0 +1,22 @@
+pypi_name: pydantic-core
+archive_name: pydantic-core
+source_dir_name: pydantic_core
+version_constraint: ""
+import_names: [pydantic_core]
+review_status: reviewed
+build:
+  backend: maturin
+  adapter: tpip
+  native_languages: [Rust]
+  compilers: [clang, cargo]
+  build_dependencies: ["maturin>=1.8,<2"]
+  system_dependencies: [clang, rust]
+  runtime_dependencies: []
+  validation_system_dependencies: []
+  env: {}
+  pip_args: []
+  exclude_arches: []
+  only_arches: []
+  python_versions: []
+  exclude_python_versions: []
+  priority: 85

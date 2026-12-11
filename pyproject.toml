@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "android-wheels"
+version = "0.1.0"
+description = "Reproducible, append-only Android/Termux Python wheel archive tooling"
+requires-python = ">=3.12"
+dependencies = ["packaging>=24.0", "PyYAML>=6.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+android-wheels = "android_wheels.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["android_wheels*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

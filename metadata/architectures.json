@@ -1,0 +1,32 @@
+{
+  "architectures": {
+    "aarch64": {
+      "android_abi": "arm64-v8a",
+      "docker_platform": "linux/arm64",
+      "elf_machine": 183,
+      "termux_arch": "aarch64",
+      "wheel_arch": "arm64_v8a"
+    },
+    "arm": {
+      "android_abi": "armeabi-v7a",
+      "docker_platform": "linux/arm/v7",
+      "elf_machine": 40,
+      "termux_arch": "arm",
+      "wheel_arch": "armeabi_v7a"
+    },
+    "i686": {
+      "android_abi": "x86",
+      "docker_platform": "linux/386",
+      "elf_machine": 3,
+      "termux_arch": "i686",
+      "wheel_arch": "x86"
+    },
+    "x86_64": {
+      "android_abi": "x86_64",
+      "docker_platform": "linux/amd64",
+      "elf_machine": 62,
+      "termux_arch": "x86_64",
+      "wheel_arch": "x86_64"
+    }
+  }
+}

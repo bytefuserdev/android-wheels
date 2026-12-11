@@ -1,0 +1,22 @@
+pypi_name: PyYAML
+archive_name: pyyaml
+source_dir_name: PyYAML
+version_constraint: ""
+import_names: [yaml]
+review_status: reviewed
+build:
+  backend: setuptools
+  adapter: tpip
+  native_languages: [C, Cython]
+  compilers: [clang]
+  build_dependencies: ["setuptools>=68", "wheel"]
+  system_dependencies: [clang, libyaml]
+  runtime_dependencies: []
+  validation_system_dependencies: [libyaml]
+  env: {}
+  pip_args: []
+  exclude_arches: []
+  only_arches: []
+  python_versions: []
+  exclude_python_versions: []
+  priority: 80

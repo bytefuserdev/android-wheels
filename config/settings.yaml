@@ -1,0 +1,7 @@
+project_name: Android Wheels
+python_minimum: "3.12"
+pypi_json_url: https://pypi.org/pypi/{package}/json
+termux_python_build_definition: https://raw.githubusercontent.com/termux/termux-packages/master/packages/python/build.sh
+termux_packages_index: https://packages.termux.dev/apt/termux-main/dists/stable/main/binary-{arch}/Packages
+termux_docker_image: termux/termux-docker
+termux_docker_tag: latest

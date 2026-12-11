@@ -1,0 +1,5 @@
+backend: git
+release_backend_enabled: false
+large_file_warning_bytes: 52428800
+git_file_hard_limit_bytes: 100000000
+external_base_url: null

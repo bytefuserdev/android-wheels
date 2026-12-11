@@ -1,0 +1,22 @@
+pypi_name: scipy
+archive_name: scipy
+source_dir_name: scipy
+version_constraint: ""
+import_names: [scipy]
+review_status: reviewed
+build:
+  backend: meson-python
+  adapter: tpip
+  native_languages: [C, C++, Fortran, Cython]
+  compilers: [clang, flang, meson, ninja]
+  build_dependencies: ["meson-python>=0.15", "Cython>=3.0", "pythran", "pybind11", "ninja", build, wheel]
+  system_dependencies: [clang, flang, libopenblas, pkg-config, python-numpy]
+  runtime_dependencies: [numpy, libopenblas]
+  validation_system_dependencies: [python-numpy, libopenblas]
+  env: {}
+  pip_args: []
+  exclude_arches: [arm, i686]
+  only_arches: []
+  python_versions: []
+  exclude_python_versions: []
+  priority: 70

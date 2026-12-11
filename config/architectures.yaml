@@ -1,0 +1,27 @@
+architectures:
+  aarch64:
+    termux_arch: aarch64
+    android_abi: arm64-v8a
+    wheel_arch: arm64_v8a
+    docker_platform: linux/arm64
+    docker_security_options: ["seccomp:unconfined"]
+    elf_machine: 183
+  arm:
+    termux_arch: arm
+    android_abi: armeabi-v7a
+    wheel_arch: armeabi_v7a
+    docker_platform: linux/arm/v7
+    docker_security_options: ["seccomp:unconfined"]
+    elf_machine: 40
+  x86_64:
+    termux_arch: x86_64
+    android_abi: x86_64
+    wheel_arch: x86_64
+    docker_platform: linux/amd64
+    elf_machine: 62
+  i686:
+    termux_arch: i686
+    android_abi: x86
+    wheel_arch: x86
+    docker_platform: linux/386
+    elf_machine: 3

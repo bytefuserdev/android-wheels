@@ -1,0 +1,39 @@
+name: Discover Python releases
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: android-wheels-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - name: Query PyPI and create review requests
+        run: python -m android_wheels.cli discover
+      - uses: peter-evans/create-pull-request@v8
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: bot/discovered-releases
+          delete-branch: false
+          commit-message: "chore: record discovered Termux wheel builds"
+          title: "Discovered Python source releases"
+          body: |
+            This pull request records stable, non-yanked PyPI source releases and creates build requests.
+            Review package recipes and source hashes before merging. Merging a request schedules Termux Docker builds.
+          labels: automated, build-request

@@ -1,0 +1,22 @@
+pypi_name: numpy
+archive_name: numpy
+source_dir_name: numpy
+version_constraint: ""
+import_names: [numpy]
+review_status: reviewed
+build:
+  backend: meson-python
+  adapter: tpip
+  native_languages: [C, C++, Cython]
+  compilers: [clang, meson, ninja]
+  build_dependencies: ["Cython>=3.1.0", "meson-python>=0.18.0", "meson>=1.5", "ninja", build, wheel]
+  system_dependencies: [clang, libopenblas, pkg-config]
+  runtime_dependencies: [libopenblas]
+  validation_system_dependencies: [libopenblas]
+  env: {}
+  pip_args: []
+  exclude_arches: []
+  only_arches: []
+  python_versions: []
+  exclude_python_versions: []
+  priority: 90

@@ -1,0 +1,53 @@
+name: Detect Termux Python support
+
+on:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+    inputs:
+      manual_override:
+        description: "Optional CPython major.minor override for recovery/testing"
+        required: false
+        type: string
+      override_architectures:
+        description: "Comma-separated architectures for a manual override"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-wheels-python-detection
+  cancel-in-progress: false
+
+jobs:
+  detect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - name: Detect current Termux Python package and repository versions
+        env:
+          PYTHON_OVERRIDE: ${{ inputs.manual_override }}
+          OVERRIDE_ARCHES: ${{ inputs.override_architectures }}
+        run: |
+          args=()
+          if [[ -n "$PYTHON_OVERRIDE" ]]; then
+            args+=(--manual-override "$PYTHON_OVERRIDE")
+            IFS=',' read -r -a arches <<< "$OVERRIDE_ARCHES"
+            for arch in "${arches[@]}"; do [[ -n "$arch" ]] && args+=(--override-architecture "$arch"); done
+          fi
+          python -m android_wheels.cli detect-python "${args[@]}"
+      - name: Commit Python support history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metadata/python-versions.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update detected Termux Python support"
+            git push
+          fi
